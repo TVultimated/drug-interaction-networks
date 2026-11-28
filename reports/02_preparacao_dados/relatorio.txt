@@ -1,0 +1,34 @@
+02 — Preparação dos dados
+
+DDInter
+  ddinter_downloads_code_A.csv: 56367 linhas
+  ddinter_downloads_code_B.csv: 15140 linhas
+  ddinter_downloads_code_D.csv: 25681 linhas
+  ddinter_downloads_code_H.csv: 11727 linhas
+  ddinter_downloads_code_L.csv: 65389 linhas
+  ddinter_downloads_code_P.csv: 5492 linhas
+  ddinter_downloads_code_R.csv: 30563 linhas
+  ddinter_downloads_code_V.csv: 12024 linhas
+Linhas lidas: 222383
+Fármacos: 1939
+Pares únicos: 160235
+Ocorrências repetidas removidas: 62148
+Gravidade dos pares únicos:
+Level
+Major       26914
+Moderate    96675
+Minor        6833
+Unknown     29813
+
+DrugCentral
+Ficheiro: drug.target.interaction.tsv
+Linhas lidas: 22364
+Linhas excluídas pelo filtro de organismo: 5438
+Registos humanos: 16926
+  Com MOA=1: 2681
+  Com MOA em branco: 14245
+  Com vários identificadores em ACCESSION: 642
+  Com vários identificadores e MOA=1: 335
+Linhas após separar ACCESSION: 18749
+Linhas idênticas removidas: 18
+Linhas exportadas: 18731

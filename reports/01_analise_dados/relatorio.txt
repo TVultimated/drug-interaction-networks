@@ -1,0 +1,822 @@
+01 — Inventário dos dados originais
+Ficheiros encontrados: 9
+Linhas físicas em branco não contam como registos.
+
+======================================================================
+Ficheiro: data\ddinter\ddinter_downloads_code_A.csv
+Registos: 56367 | Colunas: 5
+Colunas, pela ordem do ficheiro: DDInterID_A, Drug_A, DDInterID_B, Drug_B, Level
+Linhas exatamente repetidas após a primeira ocorrência: 0
+
+Exemplos do início, meio e fim do ficheiro:
+               Registo 1            Registo 28184          Registo 56367
+DDInterID_A  DDInter1263               DDInter937            DDInter1622
+Drug_A        Naltrexone  Insulin human (regular)           Rosuvastatin
+DDInterID_B     DDInter1              DDInter1717            DDInter1097
+Drug_B          Abacavir               Sucralfate  Loteprednol etabonate
+Level           Moderate                 Moderate                Unknown
+
+Perfil de todas as colunas:
+
+DDInterID_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 56367 | Distintos: 1435
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter1244': 643
+    'DDInter1340': 574
+    'DDInter1388': 566
+    'DDInter825': 551
+    'DDInter1164': 546
+
+Drug_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 56367 | Distintos: 1435
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Morphine': 643
+    'Omeprazole': 574
+    'Pantoprazole': 566
+    'Glimepiride': 551
+    'Metformin': 546
+
+DDInterID_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 56367 | Distintos: 1595
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter513': 577
+    'DDInter1197': 535
+    'DDInter393': 516
+    'DDInter252': 484
+    'DDInter1472': 433
+
+Drug_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 56367 | Distintos: 1595
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Dexamethasone': 577
+    'Metoclopramide': 535
+    'Clarithromycin': 516
+    'Bupropion': 484
+    'Pioglitazone': 433
+
+Level
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 56367 | Distintos: 4
+  Valores que podem ser lidos como números: 0
+  Todos os valores e respetivas contagens:
+    'Moderate': 33057
+    'Unknown': 14767
+    'Major': 4906
+    'Minor': 3637
+
+======================================================================
+Ficheiro: data\ddinter\ddinter_downloads_code_B.csv
+Registos: 15140 | Colunas: 5
+Colunas, pela ordem do ficheiro: DDInterID_A, Drug_A, DDInterID_B, Drug_B, Level
+Linhas exatamente repetidas após a primeira ocorrência: 0
+
+Exemplos do início, meio e fim do ficheiro:
+                Registo 1 Registo 7571 Registo 15140
+DDInterID_A    DDInter975  DDInter1277    DDInter908
+Drug_A               Iron     Neomycin      Iloprost
+DDInterID_B    DDInter582   DDInter706    DDInter766
+Drug_B       Dolutegravir    Exenatide   Fluticasone
+Level               Major     Moderate       Unknown
+
+Perfil de todas as colunas:
+
+DDInterID_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 15140 | Distintos: 1236
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter1951': 523
+    'DDInter771': 425
+    'DDInter542': 381
+    'DDInter413': 324
+    'DDInter451': 311
+
+Drug_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 15140 | Distintos: 1236
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Warfarin': 523
+    'Folic acid': 425
+    'Dicoumarol': 381
+    'Clopidogrel': 324
+    'Cyanocobalamin': 311
+
+DDInterID_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 15140 | Distintos: 1265
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter856': 447
+    'DDInter785': 419
+    'DDInter20': 390
+    'DDInter1951': 341
+    'DDInter1683': 301
+
+Drug_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 15140 | Distintos: 1265
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Heparin': 447
+    'Fostamatinib': 419
+    'Acetylsalicylic acid': 390
+    'Warfarin': 341
+    'Sodium bicarbonate': 301
+
+Level
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 15140 | Distintos: 4
+  Valores que podem ser lidos como números: 0
+  Todos os valores e respetivas contagens:
+    'Moderate': 7359
+    'Unknown': 4242
+    'Major': 2739
+    'Minor': 800
+
+======================================================================
+Ficheiro: data\ddinter\ddinter_downloads_code_D.csv
+Registos: 25681 | Colunas: 5
+Colunas, pela ordem do ficheiro: DDInterID_A, Drug_A, DDInterID_B, Drug_B, Level
+Linhas exatamente repetidas após a primeira ocorrência: 0
+
+Exemplos do início, meio e fim do ficheiro:
+              Registo 1               Registo 12841          Registo 25681
+DDInterID_A  DDInter690                 DDInter1857             DDInter766
+Drug_A          Ethanol  Triamcinolone (ophthalmic)            Fluticasone
+DDInterID_B    DDInter1                 DDInter1660            DDInter1097
+Drug_B         Abacavir                 Semaglutide  Loteprednol etabonate
+Level             Minor                    Moderate                Unknown
+
+Perfil de todas as colunas:
+
+DDInterID_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 25681 | Distintos: 1141
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter743': 756
+    'DDInter670': 724
+    'DDInter1735': 485
+    'DDInter1855': 477
+    'DDInter1066': 473
+
+Drug_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 25681 | Distintos: 1141
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Fluconazole': 756
+    'Erythromycin': 724
+    'Tacrolimus': 485
+    'Triamcinolone': 477
+    'Lidocaine': 473
+
+DDInterID_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 25681 | Distintos: 1539
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter513': 577
+    'DDInter1533': 513
+    'DDInter593': 482
+    'DDInter766': 465
+    'DDInter246': 420
+
+Drug_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 25681 | Distintos: 1539
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Dexamethasone': 577
+    'Promethazine': 513
+    'Doxepin': 482
+    'Fluticasone': 465
+    'Budesonide': 420
+
+Level
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 25681 | Distintos: 4
+  Valores que podem ser lidos como números: 0
+  Todos os valores e respetivas contagens:
+    'Moderate': 13519
+    'Unknown': 7833
+    'Major': 2314
+    'Minor': 2015
+
+======================================================================
+Ficheiro: data\ddinter\ddinter_downloads_code_H.csv
+Registos: 11727 | Colunas: 5
+Colunas, pela ordem do ficheiro: DDInterID_A, Drug_A, DDInterID_B, Drug_B, Level
+Linhas exatamente repetidas após a primeira ocorrência: 0
+
+Exemplos do início, meio e fim do ficheiro:
+                 Registo 1  Registo 5864 Registo 11727
+DDInterID_A     DDInter513   DDInter1699    DDInter381
+Drug_A       Dexamethasone  Somatotropin    Cinacalcet
+DDInterID_B     DDInter582   DDInter1718    DDInter766
+Drug_B        Dolutegravir    Sufentanil   Fluticasone
+Level                Minor      Moderate       Unknown
+
+Perfil de todas as colunas:
+
+DDInterID_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 11727 | Distintos: 1030
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter1515': 530
+    'DDInter1064': 501
+    'DDInter1855': 477
+    'DDInter885': 439
+    'DDInter1513': 402
+
+Drug_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 11727 | Distintos: 1030
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Prednisone': 530
+    'Levothyroxine': 501
+    'Triamcinolone': 477
+    'Hydrocortisone': 439
+    'Prednisolone': 402
+
+DDInterID_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 11727 | Distintos: 1136
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter513': 577
+    'DDInter1351': 365
+    'DDInter1191': 355
+    'DDInter492': 351
+    'DDInter1513': 349
+
+Drug_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 11727 | Distintos: 1136
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Dexamethasone': 577
+    'Osilodrostat': 365
+    'Methylprednisolone': 355
+    'Deflazacort': 351
+    'Prednisolone': 349
+
+Level
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 11727 | Distintos: 4
+  Valores que podem ser lidos como números: 0
+  Todos os valores e respetivas contagens:
+    'Moderate': 7051
+    'Unknown': 2766
+    'Major': 1203
+    'Minor': 707
+
+======================================================================
+Ficheiro: data\ddinter\ddinter_downloads_code_L.csv
+Registos: 65389 | Colunas: 5
+Colunas, pela ordem do ficheiro: DDInterID_A, Drug_A, DDInterID_B, Drug_B, Level
+Linhas exatamente repetidas após a primeira ocorrência: 0
+
+Exemplos do início, meio e fim do ficheiro:
+                                 Registo 1          Registo 32695            Registo 65389
+DDInterID_A                     DDInter127             DDInter758              DDInter1735
+Drug_A       Asparaginase Escherichia coli             Fluoxetine               Tacrolimus
+DDInterID_B                       DDInter1             DDInter927               DDInter888
+Drug_B                            Abacavir  Inotuzumab ozogamicin  Hydrocortisone butyrate
+Level                             Moderate               Moderate                  Unknown
+
+Perfil de todas as colunas:
+
+DDInterID_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 65389 | Distintos: 1464
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter458': 800
+    'DDInter1174': 560
+    'DDInter1735': 485
+    'DDInter1355': 479
+    'DDInter909': 477
+
+Drug_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 65389 | Distintos: 1464
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Cyclosporine': 800
+    'Methotrexate': 560
+    'Tacrolimus': 485
+    'Oxaliplatin': 479
+    'Imatinib': 477
+
+DDInterID_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 65389 | Distintos: 1546
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter1376': 683
+    'DDInter1626': 538
+    'DDInter905': 534
+    'DDInter1676': 517
+    'DDInter340': 503
+
+Drug_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 65389 | Distintos: 1546
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Ozanimod': 683
+    'Rucaparib': 538
+    'Idelalisib': 534
+    'Siponimod': 517
+    'Ceritinib': 503
+
+Level
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 65389 | Distintos: 4
+  Valores que podem ser lidos como números: 0
+  Todos os valores e respetivas contagens:
+    'Moderate': 39985
+    'Major': 15915
+    'Unknown': 7413
+    'Minor': 2076
+
+======================================================================
+Ficheiro: data\ddinter\ddinter_downloads_code_P.csv
+Registos: 5492 | Colunas: 5
+Colunas, pela ordem do ficheiro: DDInterID_A, Drug_A, DDInterID_B, Drug_B, Level
+Linhas exatamente repetidas após a primeira ocorrência: 0
+
+Exemplos do início, meio e fim do ficheiro:
+              Registo 1     Registo 2747 Registo 5492
+DDInterID_A  DDInter576      DDInter1331   DDInter134
+Drug_A       Disulfiram       Olodaterol   Atovaquone
+DDInterID_B    DDInter1      DDInter1863   DDInter766
+Drug_B         Abacavir  Triclabendazole  Fluticasone
+Level             Minor         Moderate      Unknown
+
+Perfil de todas as colunas:
+
+DDInterID_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 5492 | Distintos: 782
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter1557': 334
+    'DDInter359': 331
+    'DDInter1140': 320
+    'DDInter1202': 281
+    'DDInter1420': 221
+
+Drug_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 5492 | Distintos: 782
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Quinine': 334
+    'Chloroquine': 331
+    'Mefloquine': 320
+    'Metronidazole': 281
+    'Pentamidine': 221
+
+DDInterID_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 5492 | Distintos: 795
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter893': 479
+    'DDInter1202': 339
+    'DDInter1863': 213
+    'DDInter1103': 189
+    'DDInter852': 152
+
+Drug_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 5492 | Distintos: 795
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Hydroxychloroquine': 479
+    'Metronidazole': 339
+    'Triclabendazole': 213
+    'Lumefantrine': 189
+    'Halofantrine': 152
+
+Level
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 5492 | Distintos: 4
+  Valores que podem ser lidos como números: 0
+  Todos os valores e respetivas contagens:
+    'Moderate': 3270
+    'Major': 1278
+    'Unknown': 666
+    'Minor': 278
+
+======================================================================
+Ficheiro: data\ddinter\ddinter_downloads_code_R.csv
+Registos: 30563 | Colunas: 5
+Colunas, pela ordem do ficheiro: DDInterID_A, Drug_A, DDInterID_B, Drug_B, Level
+Linhas exatamente repetidas após a primeira ocorrência: 0
+
+Exemplos do início, meio e fim do ficheiro:
+                 Registo 1 Registo 15282          Registo 30563
+DDInterID_A     DDInter513    DDInter149             DDInter766
+Drug_A       Dexamethasone     Azatadine            Fluticasone
+DDInterID_B     DDInter582   DDInter1605            DDInter1097
+Drug_B        Dolutegravir   Risperidone  Loteprednol etabonate
+Level                Minor      Moderate                Unknown
+
+Perfil de todas as colunas:
+
+DDInterID_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 30563 | Distintos: 1218
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter343': 492
+    'DDInter1855': 477
+    'DDInter1066': 473
+    'DDInter885': 439
+    'DDInter429': 404
+
+Drug_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 30563 | Distintos: 1218
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Cetirizine': 492
+    'Triamcinolone': 477
+    'Lidocaine': 473
+    'Hydrocortisone': 439
+    'Codeine': 404
+
+DDInterID_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 30563 | Distintos: 1408
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter513': 577
+    'DDInter1533': 513
+    'DDInter766': 465
+    'DDInter1632': 456
+    'DDInter900': 455
+
+Drug_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 30563 | Distintos: 1408
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Dexamethasone': 577
+    'Promethazine': 513
+    'Fluticasone': 465
+    'Salbutamol': 456
+    'Ibuprofen': 455
+
+Level
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 30563 | Distintos: 4
+  Valores que podem ser lidos como números: 0
+  Todos os valores e respetivas contagens:
+    'Moderate': 19675
+    'Unknown': 7133
+    'Major': 2617
+    'Minor': 1138
+
+======================================================================
+Ficheiro: data\ddinter\ddinter_downloads_code_V.csv
+Registos: 12024 | Colunas: 5
+Colunas, pela ordem do ficheiro: DDInterID_A, Drug_A, DDInterID_B, Drug_B, Level
+Linhas exatamente repetidas após a primeira ocorrência: 0
+
+Exemplos do início, meio e fim do ficheiro:
+              Registo 1       Registo 6013 Registo 12024
+DDInterID_A    DDInter1        DDInter1513   DDInter1663
+Drug_A         Abacavir       Prednisolone     Sevelamer
+DDInterID_B  DDInter424         DDInter933    DDInter766
+Drug_B       Cobicistat  Insulin glulisine   Fluticasone
+Level          Moderate           Moderate       Unknown
+
+Perfil de todas as colunas:
+
+DDInterID_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 12024 | Distintos: 1321
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter771': 425
+    'DDInter1513': 402
+    'DDInter1533': 319
+    'DDInter690': 223
+    'DDInter488': 180
+
+Drug_A
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 12024 | Distintos: 1321
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Folic acid': 425
+    'Prednisolone': 402
+    'Promethazine': 319
+    'Ethanol': 223
+    'Deferasirox': 180
+
+DDInterID_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 12024 | Distintos: 1352
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'DDInter1533': 513
+    'DDInter1513': 349
+    'DDInter488': 338
+    'DDInter424': 327
+    'DDInter1110': 316
+
+Drug_B
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 12024 | Distintos: 1352
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Promethazine': 513
+    'Prednisolone': 349
+    'Deferasirox': 338
+    'Cobicistat': 327
+    'Macimorelin': 316
+
+Level
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 12024 | Distintos: 4
+  Valores que podem ser lidos como números: 0
+  Todos os valores e respetivas contagens:
+    'Moderate': 6451
+    'Major': 2924
+    'Unknown': 2362
+    'Minor': 287
+
+======================================================================
+Ficheiro: data\drug_central\drug.target.interaction.tsv
+Registos: 22364 | Colunas: 20
+Colunas, pela ordem do ficheiro: DRUG_NAME, STRUCT_ID, TARGET_NAME, TARGET_CLASS, ACCESSION, GENE, SWISSPROT, ACT_VALUE, ACT_UNIT, ACT_TYPE, ACT_COMMENT, ACT_SOURCE, RELATION, MOA, MOA_SOURCE, ACT_SOURCE_URL, MOA_SOURCE_URL, ACTION_TYPE, TDL, ORGANISM
+Linhas exatamente repetidas após a primeira ocorrência: 18
+
+Exemplos do início, meio e fim do ficheiro:
+                                                                                                                                                             Registo 1                                                                                          Registo 11183                                                                Registo 22364
+DRUG_NAME                                                                                                                                              levobupivacaine                                                                                            propranolol                                                           sibeprenlimab-szsi
+STRUCT_ID                                                                                                                                                            4                                                                                                   2303                                                                         5862
+TARGET_NAME                                                                                                       Potassium voltage-gated channel subfamily H member 2                                                                             Beta-2 adrenergic receptor                           Tumor necrosis factor ligand superfamily member 13
+TARGET_CLASS                                                                                                                                               Ion channel                                                                                                   GPCR                                                                     Cytokine
+ACCESSION                                                                                                                                                       Q12809                                                                                                 Q28044                                                                       O75888
+GENE                                                                                                                                                             KCNH2                                                                                                  ADRB2                                                                      TNFSF13
+SWISSPROT                                                                                                                                                  KCNH2_HUMAN                                                                                            ADRB2_BOVIN                                                                  TNF13_HUMAN
+ACT_VALUE                                                                                                                                                         4.89                                                                                                   9.05                                                                        12.02
+ACT_UNIT                                                                                                                                                       (vazio)                                                                                                (vazio)                                                                      (vazio)
+ACT_TYPE                                                                                                                                                          IC50                                                                                                     Kd                                                                           Kd
+ACT_COMMENT     Inhibition of wild-type human ERG channel expressed in HEK293 cells assessed as blockade of potassium tail current by whole-cell patch clamp technique  Affinity for cow beta-2 adrenergic receptor by measuring displacement (-)-[3H]dihydroalprenolol (DHA)                                                          Mechanism of Action
+ACT_SOURCE                                                                                                                                                      CHEMBL                                                                                                 CHEMBL                                                                   DRUG LABEL
+RELATION                                                                                                                                                             =                                                                                                      =                                                                            =
+MOA                                                                                                                                                            (vazio)                                                                                                (vazio)                                                                            1
+MOA_SOURCE                                                                                                                                                     (vazio)                                                                                                (vazio)                                                                   DRUG LABEL
+ACT_SOURCE_URL                                                                                                                                                 (vazio)                                                                                                (vazio)  https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761434s000lbl.pdf
+MOA_SOURCE_URL                                                                                                                                                 (vazio)                                                                                                (vazio)  https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761434s000lbl.pdf
+ACTION_TYPE                                                                                                                                                    (vazio)                                                                                                (vazio)                                                             ANTIBODY BINDING
+TDL                                                                                                                                                              Tclin                                                                                                (vazio)                                                                         Tbio
+ORGANISM                                                                                                                                                  Homo sapiens                                                                                             Bos taurus                                                                 Homo sapiens
+
+Perfil de todas as colunas:
+
+DRUG_NAME
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 22364 | Distintos: 2897
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'sunitinib': 285
+    'fedratinib': 282
+    'fostamatinib': 265
+    'nintedanib': 225
+    'midostaurin': 214
+
+STRUCT_ID
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 22364 | Distintos: 2897
+  Valores que podem ser lidos como números: 22364
+  Cinco valores mais frequentes:
+    '2544': 285
+    '5347': 282
+    '5280': 265
+    '4903': 225
+    '5231': 214
+
+TARGET_NAME
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 22364 | Distintos: 2358
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'D(2) dopamine receptor': 261
+    '5-hydroxytryptamine receptor 1A': 243
+    '5-hydroxytryptamine receptor 2A': 235
+    'Alpha-1A adrenergic receptor': 225
+    'Histamine H1 receptor': 215
+
+TARGET_CLASS
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 22364 | Distintos: 25
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'GPCR': 6543
+    'Enzyme': 5653
+    'Kinase': 4802
+    'Ion channel': 1830
+    'Transporter': 1449
+
+ACCESSION
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 22364 | Distintos: 3253
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Q12809': 196
+    'P28223': 188
+    'P35462': 182
+    'P14416': 180
+    'P08913': 178
+
+GENE
+  Vazios: 470 | Só espaços: 0
+  Preenchidos: 21894 | Distintos: 2709
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'KCNH2': 197
+    'DRD2': 197
+    'HTR2A': 195
+    'HRH1': 189
+    'ADRA2A': 188
+
+SWISSPROT
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 22364 | Distintos: 3253
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'KCNH2_HUMAN': 196
+    '5HT2A_HUMAN': 188
+    'DRD3_HUMAN': 182
+    'DRD2_HUMAN': 180
+    'ADA2A_HUMAN': 178
+
+ACT_VALUE
+  Vazios: 1612 | Só espaços: 0
+  Preenchidos: 20752 | Distintos: 2588
+  Valores que podem ser lidos como números: 20752
+  Cinco valores mais frequentes:
+    '6': 216
+    '7': 161
+    '5': 150
+    '5.7': 140
+    '8': 128
+
+ACT_UNIT
+  Vazios: 22364 | Só espaços: 0
+  Preenchidos: 0 | Distintos: 0
+  Valores que podem ser lidos como números: 0
+  Sem valores preenchidos.
+
+ACT_TYPE
+  Vazios: 1616 | Só espaços: 0
+  Preenchidos: 20748 | Distintos: 25
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Ki': 8261
+    'IC50': 6944
+    'Kd': 4433
+    'EC50': 1008
+    'AC50': 35
+
+ACT_COMMENT
+  Vazios: 6032 | Só espaços: 0
+  Preenchidos: 16332 | Distintos: 7484
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Kinobeads (epsilon), multiple immobilized ATP-competitive broad spectrum kinase inhibitors, used to assess residual binding of ~300 proteins simultaneously from cell lysate in the presence of a compound. Quantitative readout performed by mass spectrometry.': 715
+    'Mechanism of Action': 398
+    'DRUGMATRIX: Serotonin (5-Hydroxytryptamine) 5-HT2B radioligand binding (ligand: [3H] Lysergic acid diethylamide)': 84
+    'DRUGMATRIX: Alpha-2A adrenergic receptor radioligand binding (ligand: MK-912)': 80
+    'DRUGMATRIX: Norepinephrine Transporter radioligand binding (ligand: [125I] RTI-55)': 78
+
+ACT_SOURCE
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 22364 | Distintos: 10
+  Valores que podem ser lidos como números: 0
+  Todos os valores e respetivas contagens:
+    'CHEMBL': 13702
+    'WOMBAT-PK': 2827
+    'DRUG MATRIX': 2255
+    'IUPHAR': 1384
+    'SCIENTIFIC LITERATURE': 818
+    'PDSP': 734
+    'DRUG LABEL': 477
+    'UNKNOWN': 86
+    'DRUGBANK': 64
+    'KEGG DRUG': 17
+
+RELATION
+  Vazios: 1864 | Só espaços: 0
+  Preenchidos: 20500 | Distintos: 4
+  Valores que podem ser lidos como números: 0
+  Todos os valores e respetivas contagens:
+    '=': 20479
+    '~': 19
+    '-': 1
+    '>': 1
+
+MOA
+  Vazios: 19334 | Só espaços: 0
+  Preenchidos: 3030 | Distintos: 1
+  Valores que podem ser lidos como números: 3030
+  Todos os valores e respetivas contagens:
+    '1': 3030
+
+MOA_SOURCE
+  Vazios: 19335 | Só espaços: 0
+  Preenchidos: 3029 | Distintos: 7
+  Valores que podem ser lidos como números: 0
+  Todos os valores e respetivas contagens:
+    'CHEMBL': 1679
+    'DRUG LABEL': 803
+    'SCIENTIFIC LITERATURE': 380
+    'IUPHAR': 100
+    'KEGG DRUG': 60
+    'DRUGBANK': 5
+    'EXPERT CURATOR': 2
+
+ACT_SOURCE_URL
+  Vazios: 21150 | Só espaços: 0
+  Preenchidos: 1214 | Distintos: 625
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'https://pubmed.ncbi.nlm.nih.gov/30093503': 27
+    'https://pubmed.ncbi.nlm.nih.gov/24947465': 24
+    'https://pubmed.ncbi.nlm.nih.gov/26641137': 18
+    'https://pubmed.ncbi.nlm.nih.gov/29061741': 12
+    'http://dx.doi.org/10.1021/acs.jmedchem.6b00990': 10
+
+MOA_SOURCE_URL
+  Vazios: 19334 | Só espaços: 0
+  Preenchidos: 3030 | Distintos: 2037
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL18': 13
+    'https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL646': 12
+    'https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/209445s000lbl.pdf': 12
+    'https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL932': 12
+    'http://www.accessdata.fda.gov/drugsatfda_docs/label/2015/205353s000lbl.pdf': 11
+
+ACTION_TYPE
+  Vazios: 17724 | Só espaços: 0
+  Preenchidos: 4640 | Distintos: 24
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'INHIBITOR': 1729
+    'AGONIST': 990
+    'ANTAGONIST': 889
+    'BLOCKER': 349
+    'ANTIBODY BINDING': 124
+
+TDL
+  Vazios: 5093 | Só espaços: 0
+  Preenchidos: 17271 | Distintos: 34
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Tclin': 10242
+    'Tchem': 5093
+    'Tbio': 1226
+    'Tclin|Tclin|Tclin': 295
+    'Tclin|Tclin': 191
+
+ORGANISM
+  Vazios: 0 | Só espaços: 0
+  Preenchidos: 22364 | Distintos: 277
+  Valores que podem ser lidos como números: 0
+  Cinco valores mais frequentes:
+    'Homo sapiens': 16926
+    'Rattus norvegicus': 2159
+    'Mus musculus': 643
+    'Bos taurus': 315
+    'Escherichia coli (strain K12)': 183
+
+======================================================================
+Comparação das colunas entre ficheiros da mesma pasta:
+
+data\ddinter: 1 estrutura(s) de colunas
+  Ficheiros: ddinter_downloads_code_A.csv, ddinter_downloads_code_B.csv, ddinter_downloads_code_D.csv, ddinter_downloads_code_H.csv, ddinter_downloads_code_L.csv, ddinter_downloads_code_P.csv, ddinter_downloads_code_R.csv, ddinter_downloads_code_V.csv
+  Colunas: DDInterID_A, Drug_A, DDInterID_B, Drug_B, Level
+
+data\drug_central: 1 estrutura(s) de colunas
+  Ficheiros: drug.target.interaction.tsv
+  Colunas: DRUG_NAME, STRUCT_ID, TARGET_NAME, TARGET_CLASS, ACCESSION, GENE, SWISSPROT, ACT_VALUE, ACT_UNIT, ACT_TYPE, ACT_COMMENT, ACT_SOURCE, RELATION, MOA, MOA_SOURCE, ACT_SOURCE_URL, MOA_SOURCE_URL, ACTION_TYPE, TDL, ORGANISM

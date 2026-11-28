@@ -1,0 +1,20 @@
+03 — Cruzamento dos dados
+
+Fármacos DDInter: 1939
+Com correspondência no DrugCentral (registos humanos): 1221
+Sem correspondência: 718
+Correspondências ambíguas: 0
+Com alvos MOA: 1016
+
+Pares DDInter: 160235
+Com alvos MOA nos dois fármacos: 72869
+Com alvos em comum: 1920 (2.6% dos pares comparáveis)
+
+Cobertura de alvos MOA por gravidade
+CoberturaMOA  Nenhum     Um  Ambos  Com partilha
+Level                                           
+Major           2911  11821  12182           452
+Moderate       11506  41729  43440          1320
+Minor           1233   3826   1774            16
+Unknown         2524  11816  15473           132
+Total          18174  69192  72869          1920
