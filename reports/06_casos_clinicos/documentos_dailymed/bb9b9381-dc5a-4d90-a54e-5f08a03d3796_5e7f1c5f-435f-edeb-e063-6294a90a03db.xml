@@ -1,0 +1,3261 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:hl7-org:v3" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="5e7f1c5f-435f-edeb-e063-6294a90a03db"/>
+   <code code="34391-3" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN PRESCRIPTION DRUG LABEL"/>
+   <title>These highlights do not include all the information needed to use TERIFLUNOMIDE TABLETS safely and effectively. See full prescribing information for TERIFLUNOMIDE TABLETS.
+ <br/>
+TERIFLUNOMIDE  tablets,  for oral use
+ <br/>
+Initial U.S. Approval: 2012
+</title>
+   <effectiveTime value="20261023"/>
+   <setId root="bb9b9381-dc5a-4d90-a54e-5f08a03d3796"/>
+   <versionNumber value="1"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id root="1.3.6.1.4.1.519.1" extension="117941593"/>
+            <name>Civica Script LLC</name>
+            <assignedEntity>
+               <assignedOrganization>
+                  <assignedEntity>
+                     <assignedOrganization>
+                        <id root="1.3.6.1.4.1.519.1" extension="650980746"/>
+                        <name>Annora Pharma Private Limited</name>
+                     </assignedOrganization>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" displayName="manufacture" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="82249-111" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" displayName="manufacture" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="82249-112" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                  </assignedEntity>
+               </assignedOrganization>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="5e7f2bec-c7cd-0179-e063-6294a90ab45c"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20261023"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="82249-111" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Teriflunomide
+</name>
+                        <formCode code="C42931" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET, FILM COATED"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Teriflunomide</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator unit="mg" value="7"/>
+                              <denominator unit="1" value="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="1C058IKG3B" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TERIFLUNOMIDE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="1C058IKG3B" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>TERIFLUNOMIDE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SILICON DIOXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="O8232NY3SJ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STARCH, CORN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="RFW2ET671P" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYDROXYPROPYL CELLULOSE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="EWQ57Q8I5X" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>LACTOSE MONOHYDRATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="70097M6I30" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MAGNESIUM STEARATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="PNR0YF693Y" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MICROCRYSTALLINE CELLULOSE 102</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="5856J3G2A2" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM STARCH GLYCOLATE TYPE A POTATO</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="0WZ8WG20P6" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYPROMELLOSE 2910 (6 MPA.S)</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="15FIX9V2JP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TITANIUM DIOXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="7SEV7J4R1U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TALC</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="B697894SGQ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>POLYETHYLENE GLYCOL 400</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="EX438O2MRT" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>FERRIC OXIDE YELLOW</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="30" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="82249-111-30" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20261026"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="ANDA209598" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20261026"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48330" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="yellow" xsi:type="CE">
+                              <originalText>light yellow to yellow</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND" xsi:type="CE">
+                              <originalText/>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value unit="mm" value="5" xsi:type="PQ"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value value="1" xsi:type="INT"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">H;T19</value>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="82249-112" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Teriflunomide
+</name>
+                        <formCode code="C42931" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET, FILM COATED"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Teriflunomide</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator unit="mg" value="14"/>
+                              <denominator unit="1" value="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="1C058IKG3B" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TERIFLUNOMIDE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="1C058IKG3B" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>TERIFLUNOMIDE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SILICON DIOXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="O8232NY3SJ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STARCH, CORN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="RFW2ET671P" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYDROXYPROPYL CELLULOSE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="EWQ57Q8I5X" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>LACTOSE MONOHYDRATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="70097M6I30" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MAGNESIUM STEARATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="PNR0YF693Y" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MICROCRYSTALLINE CELLULOSE 102</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="5856J3G2A2" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM STARCH GLYCOLATE TYPE A POTATO</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="0WZ8WG20P6" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYPROMELLOSE 2910 (6 MPA.S)</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="15FIX9V2JP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TITANIUM DIOXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="B697894SGQ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>POLYETHYLENE GLYCOL 400</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="7SEV7J4R1U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TALC</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="30" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="82249-112-30" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20261026"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="ANDA209598" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20261026"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="white" xsi:type="CE">
+                              <originalText>white to off white</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND" xsi:type="CE">
+                              <originalText/>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value unit="mm" value="7" xsi:type="PQ"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value value="1" xsi:type="INT"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">H;T41</value>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="rcm">
+               <id root="5e7f1c5f-4360-edeb-e063-6294a90a03db"/>
+               <code code="43683-2" codeSystem="2.16.840.1.113883.6.1" displayName="RECENT MAJOR CHANGES SECTION"/>
+               <effectiveTime value="20260404"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Warnings and Precautions
+ 
+    <linkHtml href="#Section_5.6">(5.8)</linkHtml>                                                                                2/2026
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_0">
+               <id root="5e7f1c5f-4361-edeb-e063-6294a90a03db"/>
+               <code code="34066-1" codeSystem="2.16.840.1.113883.6.1" displayName="BOXED WARNING SECTION"/>
+               <title>WARNING: HEPATOTOXICITY and EMBRYOFETAL TOXICITY</title>
+               <text>
+                  <br/>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="bold"/>
+                     </content>
+                  </paragraph>
+                  <br/>
+                  <paragraph>
+                     <content styleCode="bold">• Hepatotoxicity 
+   <br/>  Clinically significant and potentially life-threatening liver injury, including acute liver failure requiring transplant, has been reported in patients treated with teriflunomide in the postmarketing setting
+  
+   <content styleCode="italics">[see Warnings and Precautions (
+   
+    <linkHtml href="#Section_5.1">5.1</linkHtml>)].
+  
+   </content>Concomitant use of teriflunomide with other hepatotoxic drugs may increase the risk of severe liver injury.
+ 
+  </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold"> </content>
+                  </paragraph>
+                  <br/>
+                  <paragraph>
+                     <content styleCode="bold">Obtain transaminase and bilirubin levels within 6 months before initiation of teriflunomide therapy. Monitor ALT levels at least monthly for six months after starting teriflunomide
+  
+   <content styleCode="italics">[see Warnings and Precautions (
+   
+    <linkHtml href="#Section_5.1">5.1</linkHtml>)].
+  
+   </content>If drug induced liver injury is suspected, discontinue teriflunomide and start an accelerated elimination procedure with cholestyramine or charcoal
+  
+   <content styleCode="italics">[see Warnings and Precautions (
+   
+    <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+  
+   </content>Teriflunomide is contraindicated in patients with severe hepatic impairment
+  
+   <content styleCode="italics">[see Contraindications (
+   
+    <linkHtml href="#Section_4">4</linkHtml>)].
+  
+   </content>Patients with pre-existing liver disease may be at increased risk of developing elevated serum transaminases when taking teriflunomide.
+ 
+  </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold"> </content>
+                  </paragraph>
+                  <br/>
+                  <paragraph>
+                     <content styleCode="bold">• Embryofetal Toxicity 
+   <br/>  Teriflunomide is contraindicated for use in pregnant women and in females of reproductive potential who are not using effective contraception because of the potential for fetal harm. Teratogenicity and embryolethality occurred in animals at plasma teriflunomide exposures lower than that in humans. Exclude pregnancy before the start of treatment with teriflunomide in females of reproductive potential. Advise females of reproductive potential to use effective contraception during teriflunomide treatment and during an accelerated drug elimination procedure after teriflunomide treatment. Stop teriflunomide and use an accelerated drug elimination procedure if the patient becomes pregnant
+  
+   <content styleCode="italics">[see Contraindications (
+   
+    <linkHtml href="#Section_4">4</linkHtml>), Warnings and Precautions (
+   
+    <linkHtml href="#Section_5.2">5.2</linkHtml>,
+   
+    <linkHtml href="#Section_5.3">5.3</linkHtml>), Use in Specific Populations (
+   
+    <linkHtml href="#Section_8.1">8.1</linkHtml>,
+   
+    <linkHtml href="#Section_8.3">8.3</linkHtml>), and Clinical Pharmacology (
+   
+    <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+  
+   </content>
+                     </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold"/>
+                        </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="bold">WARNING: HEPATOTOXICITY and EMBRYOFETAL TOXICITY 
+     <br/>
+                              <content styleCode="italics">See full prescribing information for complete boxed warning.</content>
+                           </content>
+                        </paragraph>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>
+                              <content styleCode="bold">Hepatotoxicity 
+      <br/>  Clinically significant and potentially life-threatening liver injury, including acute liver failure requiring transplant, has been reported in patients treated with teriflunomide in the postmarketing setting (
+   
+      <linkHtml href="#Section_5.1">5.1</linkHtml>). Concomitant use of teriflunomide with other hepatotoxic drugs may increase the risk of severe liver injury. Obtain transaminase and bilirubin levels within 6 months before initiation of teriflunomide and monitor ALT levels at least monthly for six months (
+   
+      <linkHtml href="#Section_5.1">5.1</linkHtml>). If drug induced liver injury is suspected, discontinue teriflunomide and start accelerated elimination procedure (
+   
+      <linkHtml href="#Section_5.3">5.3</linkHtml>).
+  
+     </content>
+                           </item>
+                           <item>
+                              <content styleCode="bold">Embryofetal Toxicity 
+      <br/>  Teratogenicity and embryolethality occurred in animals administered teriflunomide (
+   
+      <linkHtml href="#Section_5.2">5.2</linkHtml>,
+   
+      <linkHtml href="#Section_8.1">8.1</linkHtml>). Exclude pregnancy prior to initiating teriflunomide therapy (
+   
+      <linkHtml href="#Section_4">4</linkHtml>,
+   
+      <linkHtml href="#Section_5.2">5.2</linkHtml>,
+   
+      <linkHtml href="#Section_8.1">8.1</linkHtml>,
+   
+      <linkHtml href="#Section_8.3">8.3</linkHtml>). Advise use of effective contraception in females of reproductive potential during treatment and during an accelerated drug elimination procedure (
+   
+      <linkHtml href="#Section_4">4</linkHtml>,
+   
+      <linkHtml href="#Section_5.2">5.2</linkHtml>,
+   
+      <linkHtml href="#Section_5.3">5.3</linkHtml>,
+   
+      <linkHtml href="#Section_8.1">8.1</linkHtml>,
+   
+      <linkHtml href="#Section_8.3">8.3</linkHtml>). Stop teriflunomide and use an accelerated drug elimination procedure if the patient becomes pregnant (
+   
+      <linkHtml href="#Section_5.2">5.2</linkHtml>,
+   
+      <linkHtml href="#Section_5.3">5.3</linkHtml>,
+   
+      <linkHtml href="#Section_8.1">8.1</linkHtml>).
+  
+     </content>
+                           </item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_1">
+               <id root="5e7f1c5f-4362-edeb-e063-6294a90a03db"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>1 INDICATIONS AND USAGE</title>
+               <text>
+                  <br/>
+                  <paragraph>Teriflunomide tablets are indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults.</paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <br/>
+                        <paragraph>Teriflunomide tablet is a pyrimidine synthesis inhibitor indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults. (
+ 
+    <linkHtml href="#Section_1">1</linkHtml>)
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_2">
+               <id root="5e7f1c5f-4363-edeb-e063-6294a90a03db"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>2 DOSAGE AND ADMINISTRATION</title>
+               <text>
+                  <br/>
+                  <paragraph>The recommended dose of teriflunomide tablet is 7 mg or 14 mg orally once daily.</paragraph>
+                  <paragraph>Teriflunomide tablet can be taken with or without food.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Monitoring to Assess Safety</content>
+                  </paragraph>
+                  <paragraph>• Obtain transaminase and bilirubin levels within 6 months before initiation of teriflunomide tablets therapy. Monitor ALT levels at least monthly for six months after starting teriflunomide tablets
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.1">5.1</linkHtml>)].
+ 
+  </content>
+                     <br/>  • Obtain a complete blood cell count (CBC) within 6 months before the initiation of treatment with teriflunomide tablets. Further monitoring should be based on signs and symptoms of infection
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.4">5.4</linkHtml>)].
+ 
+  </content>
+                     <br/>  • Prior to initiating teriflunomide tablets, screen patients for latent tuberculosis infection with a tuberculin skin test or blood test for mycobacterium tuberculosis infection
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.4">5.4</linkHtml>)].
+ 
+  </content>
+                     <br/>  • Exclude pregnancy prior to initiation of treatment with teriflunomide tablets in females of reproductive potential
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.2">5.2</linkHtml>)].
+ 
+  </content>
+                     <br/>  • Check blood pressure before start of teriflunomide tablets treatment and periodically thereafter
+ 
+  <content styleCode="italics">[see Warnings and Precautions
+  
+   <linkHtml href="#Section_5.7">(5.10)].</linkHtml>
+                     </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>7 mg or 14 mg orally once daily, with or without food. (
+ 
+    <linkHtml href="#Section_2">2</linkHtml>)
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_3">
+               <id root="5e7f1c5f-4364-edeb-e063-6294a90a03db"/>
+               <code code="43678-2" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE FORMS &amp; STRENGTHS SECTION"/>
+               <title>3 DOSAGE FORMS AND STRENGTHS</title>
+               <text>
+                  <br/>
+                  <paragraph>Teriflunomide is available as 7 mg and 14 mg tablets. 
+  <br/>  Teriflunomide tablets, 7 mg are light yellow to yellow colored, round shaped, biconvex, film-coated tablets debossed with 'H' on one side and 'T19' on the other side. 
+  <br/>  Teriflunomide tablets, 14 mg are white to off white colored, round shaped, biconvex, film-coated tablets debossed with 'H' on one side and 'T41' on the other side.
+ </paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>7 mg and 14 mg film-coated tablets (
+ 
+    <linkHtml href="#Section_3">3</linkHtml>)
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_4">
+               <id root="5e7f1c5f-4365-edeb-e063-6294a90a03db"/>
+               <code code="34070-3" codeSystem="2.16.840.1.113883.6.1" displayName="CONTRAINDICATIONS SECTION"/>
+               <title>4 CONTRAINDICATIONS</title>
+               <text>
+                  <br/>
+                  <paragraph>Teriflunomide tablets are contraindicated in/with: 
+  <br/>  • Patients with severe hepatic impairment
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.1">5.1</linkHtml>)].
+ 
+  </content>
+                     <br/>  • Pregnant women and females of reproductive potential not using effective contraception. Teriflunomide may cause fetal harm
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.2">5.2</linkHtml>,
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>) and Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.1">8.1</linkHtml>)].
+ 
+  </content>
+                     <br/>  • Patients with a history of a hypersensitivity reaction to teriflunomide, leflunomide, or to any of the inactive ingredients in teriflunomide tablets. Reactions have included anaphylaxis, angioedema, and serious skin reactions
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.5">5.5</linkHtml>)].
+ 
+  </content>
+                     <br/>  • Coadministration with leflunomide
+ 
+  <content styleCode="italics">[see Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)]. 
+   <br/>
+                     </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>• Severe hepatic impairment (
+ 
+    <linkHtml href="#Section_4">4</linkHtml>, 
+ 
+    <linkHtml href="#Section_5.1">5.1</linkHtml>) 
+    <br/>  • Pregnancy (
+ 
+    <linkHtml href="#Section_4">4</linkHtml>,
+ 
+    <linkHtml href="#Section_5.2">5.2</linkHtml>,
+ 
+    <linkHtml href="#Section_8.1">8.1</linkHtml>) 
+    <br/>  • Hypersensitivity (
+ 
+    <linkHtml href="#Section_4">4</linkHtml>,
+ 
+    <linkHtml href="#Section_5.5">5.5</linkHtml>) 
+    <br/>  • Current leflunomide treatment (
+ 
+    <linkHtml href="#Section_4">4</linkHtml>)
+
+   </paragraph>
+                        <br/>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_5">
+               <id root="5e7f1c5f-4366-edeb-e063-6294a90a03db"/>
+               <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+               <title>5 WARNINGS AND PRECAUTIONS</title>
+               <effectiveTime value="20260404"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <br/>
+                        <paragraph>• Elimination of teriflunomide can be accelerated by administration of cholestyramine or activated charcoal for 11 days. (
+ 
+    <linkHtml href="#Section_5.3">5.3</linkHtml>) 
+    <br/>  • Teriflunomide may decrease WBC. A recent CBC should be available before starting teriflunomide. Monitor for signs and symptoms of infection. Consider suspending treatment with teriflunomide in case of serious infection. Do not start teriflunomide in patients with active infections. (
+ 
+    <linkHtml href="#Section_5.4">5.4</linkHtml>) 
+    <br/>  • Stop teriflunomide if patient has anaphylaxis, angioedema, Stevens-Johnson syndrome, toxic epidermal necrolysis, drug reaction with eosinophilia and systemic symptoms; initiate rapid elimination. (
+ 
+    <linkHtml href="#Section_5.3">5.3</linkHtml>,
+ 
+    <linkHtml href="#Section_5.5">5.5</linkHtml>,
+ 
+    <linkHtml href="#Section_5.10">5.6</linkHtml>,
+ 
+    <linkHtml href="#Section_5.11">5.7</linkHtml>) 
+    <br/>  • Cutaneous or mucocutaneous ulcers/impaired wound healing: If ulcer or impaired wound healing is suspected, consider discontinuation of teriflunomide treatment and an accelerated drug elimination procedure.
+ 
+    <linkHtml href="#Section_5.6">(5.8)</linkHtml>
+                           <br/>  • If patient develops symptoms consistent with peripheral neuropathy, evaluate patient and consider discontinuing teriflunomide.
+ 
+    <linkHtml href="#Section_5.6">(5.9)</linkHtml>  
+    <br/>  • Teriflunomide may increase blood pressure. Measure blood pressure at treatment initiation and monitor blood pressure during treatment.
+ 
+    <linkHtml href="#Section_5.7">(5.10)</linkHtml>
+                        </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="Section_5.1">
+                     <id root="5e7f1c5f-4367-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.1 Hepatotoxicity</title>
+                     <text>
+                        <br/>
+                        <paragraph>Clinically significant and potentially life-threatening liver injury, including acute liver failure requiring transplant, has been reported in patients treated with teriflunomide in the postmarketing setting. Patients with pre-existing liver disease and patients taking other hepatotoxic drugs may be at increased risk for developing liver injury when taking teriflunomide. Clinically significant liver injury can occur at any time during treatment with teriflunomide. 
+  <br/>  Patients with pre-existing acute or chronic liver disease, or those with serum alanine aminotransferase (ALT) greater than two times the upper limit of normal (ULN) before initiating treatment, should not normally be treated with teriflunomide. Teriflunomide is contraindicated in patients with severe hepatic impairment
+ 
+  <content styleCode="italics">[see Contraindications (
+  
+   <linkHtml href="#Section_4">4</linkHtml>)].
+ 
+  </content>
+                           <br/>  In placebo-controlled trials in adult patients, ALT greater than three times the ULN occurred in 61/1045 (5.8%) and 62/1002 (6.2%) of patients receiving teriflunomide 7 mg and 14 mg, respectively, and 38/997 (3.8%) of patients receiving placebo, during the treatment period. These elevations occurred mostly within the first year of treatment. Half of the cases returned to normal without drug discontinuation. In clinical trials, if ALT elevation was greater than three times the ULN on two consecutive tests, teriflunomide was discontinued and patients underwent an accelerated elimination procedure
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+ 
+  </content>Of the patients who underwent discontinuation and accelerated elimination in controlled trials, half returned to normal or near normal values within 2 months. 
+  <br/>  One patient in the controlled trials in adult patients developed ALT 32 times the ULN and jaundice 5 months after initiation of teriflunomide 14 mg treatment. The patient was hospitalized for 5 weeks and recovered after plasmapheresis and cholestyramine accelerated elimination procedure. Teriflunomide-induced liver injury in this patient could not be ruled out. 
+  <br/>  Obtain serum transaminase and bilirubin levels within 6 months before initiation of teriflunomide therapy. Monitor ALT levels at least monthly for six months after starting teriflunomide. Consider additional monitoring when teriflunomide is given with other potentially hepatotoxic drugs. 
+  <br/>  Consider discontinuing teriflunomide if serum transaminase increase (greater than three times the ULN) is confirmed. Monitor serum transaminase and bilirubin on teriflunomide therapy, particularly in patients who develop symptoms suggestive of hepatic dysfunction, such as unexplained nausea, vomiting, abdominal pain, fatigue, anorexia, or jaundice and/or dark urine. If liver injury is suspected to be teriflunomide-induced, discontinue teriflunomide and start an accelerated elimination procedure
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)]
+ 
+  </content>and monitor liver tests weekly until normalized. If teriflunomide-induced liver injury is unlikely because some other probable cause has been found, resumption of teriflunomide therapy may be considered.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.2">
+                     <id root="5e7f1c5f-4368-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.2 Embryofetal Toxicity</title>
+                     <text>
+                        <br/>
+                        <paragraph>Teriflunomide may cause fetal harm when administered to a pregnant woman. Teratogenicity and embryofetal lethality occurred in animal reproduction studies in multiple animal species at plasma teriflunomide  exposures similar to or lower than that in humans at the maximum recommended human dose (MRHD) of 14 mg/day
+ 
+  <content styleCode="italics">[see Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.1">8.1</linkHtml>)].
+ 
+  </content>
+                           <br/>  Teriflunomide is contraindicated for use in pregnant women and in females of reproductive potential not using effective contraception
+ 
+  <content styleCode="italics">[see Contraindications (
+  
+   <linkHtml href="#Section_4">4</linkHtml>)].
+ 
+  </content>Exclude pregnancy before starting treatment with teriflunomide in females of reproductive potential
+ 
+  <content styleCode="italics">[see Dosage and Administration (
+  
+   <linkHtml href="#Section_2">2</linkHtml>)]
+ 
+  </content>. Advise females of reproductive potential to use effective contraception during teriflunomide treatment and during an accelerated drug elimination procedure after teriflunomide treatment
+ 
+  <content styleCode="italics">[see Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.3">8.3</linkHtml>)].
+ 
+  </content>If a woman becomes pregnant while taking teriflunomide, stop treatment with teriflunomide, apprise the patient of the potential risk to a fetus, and perform an accelerated drug elimination procedure to achieve a plasma teriflunomide concentration of less than 0.02 mg/L
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+ 
+  </content>
+                           <br/>  Upon discontinuing teriflunomide, it is recommended that all females of reproductive potential undergo an accelerated drug elimination procedure. Women receiving teriflunomide treatment who wish to become pregnant must discontinue teriflunomide and undergo an accelerated drug elimination procedure, which includes verification that plasma concentrations of teriflunomide are less than 0.02 mg/L (0.02 mcg/mL). Men wishing to father a child should also discontinue use of teriflunomide and either undergo an accelerated elimination procedure or wait until verification that the plasma teriflunomide concentration is less than 0.02 mg/L (0.02 mcg/mL)
+ 
+  <content styleCode="italics">[see Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.3">8.3</linkHtml>)].
+ 
+  </content>Based on animal data, human plasma concentrations of teriflunomide of less than 0.02 mg/L (0.02 mcg/mL) are expected to have minimal embryofetal risk
+ 
+  <content styleCode="italics">[see Contraindications (
+  
+   <linkHtml href="#Section_4">4</linkHtml>), Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>), and Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.1">8.1</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.3">
+                     <id root="5e7f1c5f-4369-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.3 Procedure for Accelerated Elimination of Teriflunomide</title>
+                     <text>
+                        <br/>
+                        <br/>
+                        <paragraph>Teriflunomide is eliminated slowly from the plasma
+ 
+  <content styleCode="italics">[see Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+ 
+  </content>Without an accelerated elimination procedure, it takes on average 8 months to reach plasma concentrations less than 0.02 mg/L, although because of individual variations in drug clearance it may take as long as 2 years. An accelerated elimination procedure could be used at any time after discontinuation of teriflunomide. Elimination can be accelerated by either of the following procedures: 
+  <br/>  • Administration of cholestyramine 8 g every 8 hours for 11 days. If cholestyramine 8 g    three times a day is not well tolerated, cholestyramine 4 g three times a day can be used. 
+  <br/>  • Administration of 50 g oral activated charcoal powder every 12 hours for 11 days. 
+  <br/>  If either elimination procedure is poorly tolerated, treatment days do not need to be consecutive unless there is a need to lower teriflunomide plasma concentration rapidly. 
+  <br/>  At the end of 11 days, both regimens successfully accelerated teriflunomide elimination, leading to more than 98% decrease in teriflunomide plasma concentrations. 
+  <br/>  Use of the accelerated elimination procedure may potentially result in return of disease activity if the patient had been responding to teriflunomide treatment.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.4">
+                     <id root="5e7f1c5f-436a-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.4 Bone Marrow Effects/Immunosuppression Potential/Infections</title>
+                     <text>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="underline">Bone Marrow Effects</content>
+                           <br/>  A mean decrease compared to baseline in white blood cell (WBC) count of approximately 15% (mainly neutrophils and lymphocytes) and in platelet count of approximately 10% was observed in placebo-controlled trials in adult patients with 7 mg and 14 mg of teriflunomide. The decrease in mean WBC count occurred during the first 6 weeks and WBC count remained low during treatment. In placebo-controlled studies in adult patients, neutrophil count &lt;1.5 x 10
+ 
+  <sup>9</sup>/L was observed in 12% and 16% of patients receiving teriflunomide 7 mg and 14 mg, respectively, compared with 7% of patients receiving placebo; lymphocyte count &lt;0.8 x 10
+ 
+  <sup>9</sup>/L was observed in 10% and 12% of patients receiving teriflunomide 7 mg and 14 mg, respectively, compared with 6% of patients receiving placebo. No cases of serious pancytopenia were reported in premarketing clinical trials of teriflunomide but rare cases of pancytopenia and agranulocytosis have been reported in the postmarketing setting with leflunomide. A similar risk would be expected for teriflunomide
+ 
+  <content styleCode="italics">[see Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+ 
+  </content>Cases of thrombocytopenia with teriflunomide, including rare cases with platelet counts less than 50,000/mm
+ 
+  <sup>3</sup>, have been reported in the postmarketing setting. Obtain a complete blood cell count (CBC) within 6 months before the initiation of treatment with teriflunomide. Further monitoring should be based on signs and symptoms suggestive of bone marrow suppression. 
+  <br/>
+                           <content styleCode="underline">Risk of Infection/Tuberculosis Screening</content>
+                           <br/>  Patients with active acute or chronic infections should not start treatment until the infection(s) is resolved. If a patient develops a serious infection consider suspending treatment with teriflunomide and using an accelerated elimination procedure. Reassess the benefits and risks prior to resumption of therapy. Instruct patients receiving teriflunomide to report symptoms of infections to a physician. 
+  <br/>  Teriflunomide is not recommended for patients with severe immunodeficiency, bone marrow disease, or severe, uncontrolled infections. Medications like teriflunomide that have immunosuppression potential may cause patients to be more susceptible to infections, including opportunistic infections. 
+  <br/>  In placebo-controlled studies of teriflunomide in adult patients, no overall increase in the risk of serious infections was observed with teriflunomide tablets 7 mg (2.2%) or 14 mg (2.7%) compared to placebo (2.2%). 
+  <br/>  However, one fatal case of klebsiella pneumonia sepsis occurred in a patient taking teriflunomide 14 mg for 1.7 years. Fatal infections have been reported in the postmarketing setting in patients receiving leflunomide, especially
+ 
+  <content styleCode="italics">Pneumocystis jirovecii</content>pneumonia and aspergillosis. Most of the reports were confounded by concomitant immunosuppressant therapy and/or comorbid illness which, in addition to rheumatoid disease, may predispose patients to infection. In clinical studies with teriflunomide, cytomegalovirus hepatitis reactivation has been observed. 
+  <br/>  In clinical studies with teriflunomide in adult patients, cases of tuberculosis have been observed. Prior to initiating teriflunomide, screen patients for latent tuberculosis infection with a tuberculin skin test or with a blood test for mycobacterium tuberculosis infection. Teriflunomide has not been studied in patients with a positive tuberculosis screen, and the safety of teriflunomide in individuals with latent tuberculosis infection is unknown. For patients testing positive in tuberculosis screening, treat by standard medical practice prior to therapy with teriflunomide. 
+  <br/>  Vaccination 
+  <br/>  No clinical data are available on the efficacy and safety of live vaccinations in patients taking teriflunomide. Vaccination with live vaccines is not recommended. The long half-life of teriflunomide should be considered when contemplating administration of a live vaccine after stopping teriflunomide. 
+  <br/>
+                           <content styleCode="underline">Malignancy</content>
+                           <br/>  The risk of malignancy, particularly lymphoproliferative disorders, is increased with the use of some immunosuppressive medications. There is a potential for immunosuppression with teriflunomide. No apparent increase in the incidence of malignancies and lymphoproliferative disorders was reported in the teriflunomide clinical trials, but larger and longer-term studies would be needed to determine whether there is an increased risk of malignancy or lymphoproliferative disorders with teriflunomide.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.5">
+                     <id root="5e7f1c5f-436b-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.5 Hypersensitivity Reactions</title>
+                     <text>
+                        <br/>
+                        <paragraph>Teriflunomide can cause anaphylaxis and severe allergic reactions
+ 
+  <content styleCode="italics">[see Contraindications (
+  
+   <linkHtml href="#Section_4">4</linkHtml>)].
+ 
+  </content>Signs and symptoms have included dyspnea, urticaria, and angioedema including lips, eyes, throat, and tongue.
+
+ </paragraph>
+                        <paragraph>Inform patients of the signs and symptoms of anaphylaxis and angioedema.</paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.10">
+                     <id root="5e7f1c5f-436c-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.6 Serious Skin Reactions</title>
+                     <text>
+                        <br/>
+                        <paragraph>Cases of serious skin reactions, sometimes fatal, including Stevens-Johnson syndrome (SJS), toxic epidermal necrolysis (TEN), and drug reaction with eosinophilia and systemic symptoms (DRESS)
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.11">5.7</linkHtml>)],
+ 
+  </content>have been reported with teriflunomide. Fatal outcomes were reported in one case of TEN and one case of DRESS. 
+  <br/>  Inform patients of the signs and symptoms that may signal a serious skin reaction. Instruct patients to discontinue teriflunomide and seek immediate medical care should these signs and symptoms occur. Unless the reaction is clearly not drug related, discontinue teriflunomide and begin an accelerated elimination procedure immediately
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+ 
+  </content>In such cases, patients should not be re-exposed to teriflunomide 
+ 
+  <content styleCode="italics">[see
+  
+   <content styleCode="italics">
+                                 <content styleCode="italics"> Contraindications </content>
+                              </content>(
+  
+   <linkHtml href="#Section_4">4</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.11">
+                     <id root="5e7f1c5f-436d-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.7 Drug Reaction with Eosinophilia and Systemic Symptoms</title>
+                     <text>
+                        <br/>
+                        <paragraph>Drug reaction with eosinophilia and systemic symptoms (DRESS), also known as multiorgan hypersensitivity, has occurred with teriflunomide. One fatal case of DRESS that occurred in close temporal association (34 days) with the initiation of teriflunomide treatment has been reported in the postmarketing  setting. DRESS typically, although not exclusively, presents with fever, rash, lymphadenopathy and/or facial swelling, in association with other organ system involvement, such as hepatitis, nephritis, hematologic abnormalities, myocarditis, or myositis, sometimes resembling an acute viral infection. Eosinophilia is often present. This disorder is variable in its expression, and other organ systems not noted here may be involved. It is important to note that early manifestations of hypersensitivity (e.g., fever, lymphadenopathy) may be present even though rash is not evident. If such signs or symptoms are present, the patient should be evaluated immediately.</paragraph>
+                        <paragraph>Discontinue teriflunomide, unless an alternative etiology for the signs or symptoms is established, and begin an accelerated elimination procedure immediately
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+ 
+  </content>In such cases, patients should not be re-exposed to teriflunomide
+ 
+  <content styleCode="italics">[see Contraindications (
+  
+   <linkHtml href="#Section_4">4</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.13">
+                     <id root="5e7f1c5f-436e-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.8 Cutaneous or Mucocutaneous Ulcers and Impaired Wound Healing</title>
+                     <text>
+                        <br/>
+                        <paragraph>Cutaneous or mucocutaneous ulcers and impaired wound healing have been reported in patients during therapy with teriflunomide. If an teriflunomide-associated ulcer is suspected, if ulcers persist despite appropriate therapy, or if there is a high risk for impaired wound healing after surgery, consider teriflunomide discontinuation and an accelerated drug elimination procedure
+ 
+  <content styleCode="italics">[see
+  
+   <linkHtml href="#Section_5.3">Warnings and Precautions (5.3)].</linkHtml>
+                           </content>The decision to resume teriflunomide should be based on clinical judgment of adequate wound healing.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.6">
+                     <id root="5e7f1c5f-436f-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.9 Peripheral Neuropathy</title>
+                     <text>
+                        <br/>
+                        <paragraph> In placebo-controlled studies in adult patients, peripheral neuropathy, including both polyneuropathy and mononeuropathy (e.g., carpal tunnel syndrome), occurred more frequently in patients taking teriflunomide than in patients taking placebo. The incidence of peripheral neuropathy confirmed by nerve conduction studies was 1.4% (13 patients) and 1.9% (17 patients) of patients receiving 7 mg and 14 mg of teriflunomide, respectively, compared with 0.4% receiving placebo (4 patients). Treatment was discontinued in 0.7% (8 patients) with confirmed peripheral neuropathy (3 patients receiving teriflunomide 7 mg and 5 patients receiving teriflunomide 14 mg). Five of them recovered following treatment discontinuation. Not all cases of peripheral neuropathy resolved with continued treatment. Peripheral neuropathy also occurred in patients receiving leflunomide.</paragraph>
+                        <paragraph>Age older than 60 years, concomitant neurotoxic medications, and diabetes may increase the risk for peripheral neuropathy. If a patient taking teriflunomide develops symptoms consistent with peripheral neuropathy, such as bilateral numbness or tingling of hands or feet, consider discontinuing teriflunomide therapy and performing an accelerated elimination procedure
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.7">
+                     <id root="5e7f1c5f-4370-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.10 Increased Blood Pressure</title>
+                     <text>
+                        <br/>
+                        <paragraph>In placebo-controlled studies in adult patients, the mean change from baseline to the end of study in systolic blood pressure was +2.3 mmHg and +2.7 mmHg for teriflunomide 7 mg and 14 mg, respectively, and -0.6 mmHg for placebo. The change from baseline in diastolic blood pressure was +1.4 mmHg and +1.9 mmHg for teriflunomide 7 mg and 14 mg, respectively, and -0.3 mmHg for placebo. Hypertension was an adverse reaction in 3.1% and 4.3% of patients treated with 7 mg or 14 mg of teriflunomide compared with 1.8% for placebo. Check blood pressure before start of teriflunomide treatment and periodically thereafter. Elevated blood pressure should be appropriately managed during treatment with teriflunomide.</paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.8">
+                     <id root="5e7f1c5f-4371-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.11 Respiratory Effects</title>
+                     <text>
+                        <br/>
+                        <paragraph>Interstitial lung disease, including acute interstitial pneumonitis, has been reported with teriflunomide in the postmarketing setting.</paragraph>
+                        <paragraph>Interstitial lung disease and worsening of pre-existing interstitial lung disease have been reported during treatment with leflunomide. Interstitial lung disease may be fatal and may occur acutely at any time during therapy with a variable clinical presentation. New onset or worsening pulmonary symptoms, such as cough and dyspnea, with or without associated fever, may be a reason for discontinuation of therapy and for further investigation as appropriate. If discontinuation of the drug is necessary, consider initiation of an accelerated elimination procedure
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.12">
+                     <id root="5e7f1c5f-4372-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.12 Pancreatitis in Pediatric Patients</title>
+                     <text>
+                        <br/>
+                        <br/>
+                        <paragraph>Teriflunomide is not approved for use in pediatric patients. In the pediatric clinical trial, cases of pancreatitis were observed in 1.8% (2/109) of patients receiving teriflunomide; one of these cases was serious
+ 
+  <content styleCode="italics">[see Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.4">8.4</linkHtml>)].
+ 
+  </content>If pancreatitis is suspected, discontinue teriflunomide and start an accelerated elimination procedure
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_5.9">
+                     <id root="5e7f1c5f-4373-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.13 Concomitant Use with Immunosuppressive or Immunomodulating Therapies</title>
+                     <text>
+                        <br/>
+                        <paragraph>Coadministration with antineoplastic or immunosuppressive therapies used for treatment of multiple sclerosis has not been evaluated. Safety studies in which teriflunomide was concomitantly administered with other immune modulating therapies for up to one year (interferon beta, glatiramer acetate) did not reveal any specific safety concerns. The long term safety of these combinations in the treatment of multiple sclerosis has not been established.</paragraph>
+                        <paragraph>In any situation in which the decision is made to switch from teriflunomide to another agent with a known potential for hematologic suppression, it would be prudent to monitor for hematologic toxicity, because there will be overlap of systemic exposure to both compounds. Use of an accelerated elimination procedure may decrease this risk, but may also potentially result in return of disease activity if the patient had been responding to teriflunomide treatment
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_6">
+               <id root="5e7f1c5f-4374-edeb-e063-6294a90a03db"/>
+               <code code="34084-4" codeSystem="2.16.840.1.113883.6.1" displayName="ADVERSE REACTIONS SECTION"/>
+               <title>6 ADVERSE REACTIONS</title>
+               <text>
+                  <br/>
+                  <paragraph>The following clinically significant adverse reactions are described elsewhere in the prescribing information:</paragraph>
+                  <paragraph>• Hepatotoxicity
+ 
+  <content styleCode="italics">[see Contraindications (
+  
+   <linkHtml href="#Section_4">4</linkHtml>) and Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.1">5.1</linkHtml>)]
+ 
+  </content>
+                     <br/>  • Bone Marrow Effects/Immunosuppression Potential/Infections
+ 
+  <content styleCode="italics">[see Warnings and  Precautions (
+  
+   <linkHtml href="#Section_5.4">5.4</linkHtml>)]
+ 
+  </content>
+                     <br/>  • Hypersensitivity Reactions
+ 
+  <content styleCode="italics">[see Contraindications (
+  
+   <linkHtml href="#Section_4">4</linkHtml>) and Warnings  and Precautions (
+  
+   <linkHtml href="#Section_5.5">5.5</linkHtml>)]
+ 
+  </content>
+                     <br/>  • Serious Skin Reactions
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.10">5.6</linkHtml>)]
+ 
+  </content>
+                     <br/>  • Drug Reaction with Eosinophilia and Systemic Symptoms
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.11">5.7</linkHtml>)]
+ 
+  </content>
+                  </paragraph>
+                  <paragraph>• Cutaneous or Mucocutaneous Ulcers and Impaired Wound Healing
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.13">5.8</linkHtml>)]
+ 
+  </content>
+                     <br/>  • Peripheral Neuropathy
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.6">5.9)</linkHtml>]
+ 
+  </content>
+                     <br/>  • Increased Blood Pressure
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.7">5.10</linkHtml>)]
+ 
+  </content>
+                     <br/>  • Respiratory Effects
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.8">5.11</linkHtml>)]
+ 
+  </content>
+                     <br/>  • Pancreatitis in Pediatric Patients
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.12">5.12</linkHtml>)]
+ 
+  </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <br/>
+                        <paragraph>Most common adverse reactions (≥10% and ≥2% greater than placebo): headache, diarrhea, nausea, alopecia, increase in ALT. (
+ 
+    <linkHtml href="#Section_6">6</linkHtml>)
+
+   </paragraph>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="bold">To report SUSPECTED ADVERSE REACTIONS, contact Annora Pharma Private Limited at 1-866-495-1995 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.</content>
+                        </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="Section_6.1">
+                     <id root="5e7f1c5f-4375-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>6.1 Clinical Trials Experience</title>
+                     <text>
+                        <br/>
+                        <br/>
+                        <paragraph>Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in clinical practice. 
+  <br/>  A total of 2047 patients receiving teriflunomide (7 mg or 14 mg once daily) constituted the safety population in the pooled analysis of placebo-controlled studies in patients with relapsing forms of multiple sclerosis; of these, 71% were female. The average age was 37 years. 
+  <br/>  Table 1 lists adverse reactions in placebo-controlled trials with rates that were at least 2% for teriflunomide patients and also at least 2% above the rate in placebo patients. The most common were headache, an increase in ALT, diarrhea, alopecia, and nausea. The adverse reaction most commonly associated with discontinuation was an increase in ALT (3.3%, 2.6%, and 2.3% of all patients in the teriflunomide 7 mg, teriflunomide 14 mg, and placebo treatment arms, respectively).
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Table 1: Adverse Reactions in Pooled Placebo-Controlled Studies in Patients with Relapsing Forms of Multiple Sclerosis</content>
+                        </paragraph>
+                        <br/>
+                        <table cellspacing="0" cellpadding="0" border="0" width="472.0835">
+                           <col width="27.9475982532751%"/>
+                           <col width="26.13044090717%"/>
+                           <col width="25.0316946048739%"/>
+                           <col width="20.8902662346809%"/>
+                           <tbody>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="bottom">
+                                    <content styleCode="bold">Adverse Reaction</content>
+                                    <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="middle">
+                                    <content styleCode="bold">Teriflunomide   </content>
+                                    <br/>
+                                    <content styleCode="bold"> 7 mg</content>
+                                    <content styleCode="bold"/>
+                                    <br/>
+                                    <content styleCode="bold">(N=1045)</content>
+                                    <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="middle">
+                                    <content styleCode="bold">Teriflunomide</content>
+                                    <br/>
+                                    <content styleCode="bold">14 mg</content>
+                                    <content styleCode="bold"/>
+                                    <br/>
+                                    <content styleCode="bold">(N=1002)</content>
+                                    <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="middle">
+                                    <content styleCode="bold">Placebo</content>
+                                    <br/>
+                                    <content styleCode="bold"> (N=997)</content>
+                                    <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">Headache 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">18% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">16% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">15% 
+     <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">Increase in Alanine 
+     <br/>  aminotransferase 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">  
+     <br/>  13% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">  
+     <br/>  15% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">  
+     <br/>  9% 
+     <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">Diarrhea 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">13% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">14% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">8% 
+     <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">Alopecia 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">10% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">13% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">5% 
+     <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">Nausea 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">8% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">11% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">7% 
+     <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">Paresthesia 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">8% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">9% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">7% 
+     <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">Arthralgia 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">8% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">6% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">5% 
+     <br/>
+                                 </td>
+                              </tr>
+                              <tr styleCode="Botrule">
+                                 <td styleCode="Lrule Rrule" valign="top">Neutropenia 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">4% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">6% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">2% 
+     <br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td styleCode="Lrule Rrule" valign="top">Hypertension 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">3% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">4% 
+     <br/>
+                                 </td>
+                                 <td align="center" styleCode="Rrule" valign="top">2% 
+     <br/>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph>
+                           <content styleCode="underline"> </content>
+                           <br/>
+                           <content styleCode="underline"> </content>
+                           <br/>
+                           <content styleCode="underline">Cardiovascular Deaths</content>
+                           <br/>  Four cardiovascular deaths, including three sudden deaths, and one myocardial infarction in a patient with a history of hyperlipidemia and hypertension were reported among approximately 2600 patients exposed to teriflunomide in the premarketing database. These cardiovascular deaths occurred during uncontrolled extension studies, one to nine years after initiation of treatment. A relationship between teriflunomide and cardiovascular death has not been established. 
+  <br/>
+                           <content styleCode="underline">Acute Renal Failure</content>
+                           <br/>  In placebo-controlled studies, creatinine values increased more than 100% over baseline in 8/1045 (0.8%) patients in the 7 mg teriflunomide group and 6/1002 (0.6%) patients in the 14 mg teriflunomide group versus 4/997 (0.4%) patients in the placebo group. These elevations were transient. Some elevations were accompanied by hyperkalemia. Teriflunomide may cause acute uric acid nephropathy with transient acute renal failure because teriflunomide increases renal uric acid clearance. 
+  <br/>
+                           <content styleCode="underline">Hypophosphatemia</content>
+                        </paragraph>
+                        <paragraph>In clinical trials, 18% of teriflunomide-treated patients had hypophosphatemia with serum phosphorus levels of at least 0.6 mmol/L, compared to 7% of placebo-treated patients; 4% of teriflunomide-treated patients had hypophosphatemia with serum phosphorus levels at least 0.3 mmol/L but less than 0.6 mmol/L, compared to 0.8% of placebo-treated patients. No patient in any treatment group had a serum phosphorus below 0.3 mmol/L.</paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_6.2">
+                     <id root="5e7f1c5f-4376-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>6.2 Postmarketing Experience</title>
+                     <text>
+                        <paragraph>The following adverse reactions have been identified during postapproval use of teriflunomide. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.</paragraph>
+                        <paragraph>• 
+ 
+  <content styleCode="italics">Blood and Lymphatic System Disorders:</content>Thrombocytopenia
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.4">5.4</linkHtml>)]
+ 
+  </content>
+                           <br/>  • 
+ 
+  <content styleCode="italics">Gastrointestinal Disorders:</content>Pancreatitis, colitis 
+  <br/>  • 
+ 
+  <content styleCode="italics">Hepatobiliary Disorders:</content>Drug-induced liver injury (DILI)
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.1">5.1</linkHtml>)]
+ 
+  </content>
+                           <br/>  • 
+ 
+  <content styleCode="italics">Immune System Disorders:</content>Hypersensitivity reactions, some of which were severe, such as anaphylaxis and angioedema
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.5">5.5</linkHtml>)]
+ 
+  </content>
+                           <br/>  • 
+ 
+  <content styleCode="italics">Respiratory, Thoracic, and Mediastinal Disorders:</content>Interstitial lung disease
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.8">5.11</linkHtml>)]
+ 
+  </content>
+                           <br/>  •
+ 
+  <content styleCode="italics"> Skin and Subcutaneous Tissue Disorders:</content>Severe skin reactions, including toxic epidermal necrolysis and Stevens-Johnson syndrome
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.10">5.6</linkHtml>)];
+ 
+  </content>drug reaction with eosinophilia and systemic symptoms (DRESS)
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.11">5.7</linkHtml>)]
+ 
+  </content>; psoriasis or worsening of psoriasis (including pustular psoriasis and nail psoriasis); nail disorders; cutaneous or mucocutaneous ulcers; impaired wound healing
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.13">5.8</linkHtml>)]
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_7">
+               <id root="5e7f1c5f-4377-edeb-e063-6294a90a03db"/>
+               <code code="34073-7" codeSystem="2.16.840.1.113883.6.1" displayName="DRUG INTERACTIONS SECTION"/>
+               <title>7 DRUG INTERACTIONS</title>
+               <text>
+                  <br/>
+                  <paragraph>
+                     <content styleCode="underline">Effect of Teriflunomide on CYP2C8 Substrates</content>
+                     <br/>  Teriflunomide is an inhibitor of CYP2C8
+ 
+  <content styleCode="italics">in vivo</content>. In patients taking teriflunomide, exposure of drugs metabolized by CYP2C8 (e.g., paclitaxel, pioglitazone, repaglinide, rosiglitazone) may be increased. Monitor these patients and adjust the dose of the concomitant drug(s) metabolized by CYP2C8 as required
+ 
+  <content styleCode="italics">[see Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+ 
+  </content>
+                     <br/>
+                     <content styleCode="underline">Effect of Teriflunomide on Warfarin</content>
+                     <br/>  Coadministration of teriflunomide with warfarin requires close monitoring of the international normalized ratio (INR) because teriflunomide may decrease peak INR by approximately 25%. 
+  <br/>
+                     <content styleCode="underline">Effect of Teriflunomide on Oral Contraceptives</content>
+                     <br/>  Teriflunomide may increase the systemic exposures of ethinylestradiol and levonorgestrel. Consideration should be given to the type or dose of contraceptives used in combination with teriflunomide
+ 
+  <content styleCode="italics">[see Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+ 
+  </content>
+                     <br/>
+                     <content styleCode="underline">Effect of Teriflunomide on CYP1A2 Substrates</content>
+                     <br/>  Teriflunomide may be a weak inducer of CYP1A2
+ 
+  <content styleCode="italics">in vivo</content>. In patients taking teriflunomide, exposure of drugs metabolized by CYP1A2 (e.g., alosetron, duloxetine, theophylline, tizanidine) may be reduced. Monitor these patients and adjust the dose of the concomitant drug(s) metabolized by CYP1A2 as required
+ 
+  <content styleCode="italics">[see Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+ 
+  </content>
+                     <br/>
+                     <content styleCode="underline">Effect of Teriflunomide on Organic Anion Transporter 3 (OAT3) Substrates</content>
+                     <br/>  Teriflunomide inhibits the activity of OAT3
+ 
+  <content styleCode="italics">in vivo</content>. In patients taking teriflunomide, exposure of drugs which are OAT3 substrates (e.g., cefaclor, cimetidine, ciprofloxacin, penicillin G, ketoprofen, furosemide, methotrexate, zidovudine) may be increased. Monitor these patients and adjust the dose of the concomitant drug(s) which are OAT3 substrates as required
+ 
+  <content styleCode="italics">[see Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+ 
+  </content>
+                     <br/>
+                     <content styleCode="underline">Effect of Teriflunomide on BCRP and Organic Anion Transporting Polypeptide B1 and B3 (OATP1B1/1B3) Substrates</content>
+                     <br/>  Teriflunomide inhibits the activity of BCRP and OATP1B1/1B3
+ 
+  <content styleCode="italics">in vivo</content>. For a patient taking teriflunomide, the dose of rosuvastatin should not exceed 10 mg once daily. For other substrates of BCRP (e.g., mitoxantrone) and drugs in the OATP family (e.g., methotrexate, rifampin), especially HMG-Co reductase inhibitors (e.g., atorvastatin, nateglinide, pravastatin, repaglinide, and simvastatin), consider reducing the dose of these drugs and monitor patients closely for signs and symptoms of increased exposures to the drugs while patients are taking teriflunomide
+ 
+  <content styleCode="italics">[see Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+ 
+  </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>• Drugs metabolized by CYP2C8 and OAT3 transporters: Monitor patients because teriflunomide may increase exposure of these drugs. (
+ 
+    <linkHtml href="#Section_7">7</linkHtml>) 
+    <br/>  • Teriflunomide may increase exposure of ethinylestradiol and levonorgestrel. Choose an appropriate oral contraceptive. (
+ 
+    <linkHtml href="#Section_7">7</linkHtml>) 
+    <br/>  • Drugs metabolized by CYP1A2: Monitor patients because teriflunomide may decrease exposure of these drugs. (
+ 
+    <linkHtml href="#Section_7">7</linkHtml>) 
+    <br/>  • Warfarin: Monitor INR as teriflunomide may decrease INR. (
+ 
+    <linkHtml href="#Section_7">7</linkHtml>) 
+    <br/>  • Drugs metabolized by BCRP and OATP1B1/B3 transporters: Monitor patients because teriflunomide may increase exposure of these drugs. (
+ 
+    <linkHtml href="#Section_7">7</linkHtml>) 
+    <br/>  • Rosuvastatin: The dose of rosuvastatin should not exceed 10 mg once daily in patients taking teriflunomide. (
+ 
+    <linkHtml href="#Section_7">7</linkHtml>)
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_8">
+               <id root="5e7f1c5f-4378-edeb-e063-6294a90a03db"/>
+               <code code="43684-0" codeSystem="2.16.840.1.113883.6.1" displayName="USE IN SPECIFIC POPULATIONS SECTION"/>
+               <title>8 USE IN SPECIFIC POPULATIONS</title>
+               <effectiveTime value="20260404"/>
+               <component>
+                  <section ID="Section_8.1">
+                     <id root="5e7f1c5f-4379-edeb-e063-6294a90a03db"/>
+                     <code code="42228-7" codeSystem="2.16.840.1.113883.6.1" displayName="PREGNANCY SECTION"/>
+                     <title>8.1 Pregnancy</title>
+                     <text>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                           <br/>  Teriflunomide is contraindicated for use in pregnant women and females of reproductive potential not using effective contraception because of the potential for fetal harm based on animal data
+ 
+  <content styleCode="italics">[see Contraindications (
+  
+   <linkHtml href="#Section_4">4</linkHtml>) and Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.2">5.2</linkHtml>)]
+ 
+  </content>
+                           <br/>  In animal reproduction studies in rat and rabbit, oral administration of teriflunomide during organogenesis caused teratogenicity and embryolethality at plasma exposures (AUC) lower than that at the maximum recommended human dose (MRHD) of 14 mg/day
+ 
+  <content styleCode="italics">[see Data].</content>Available human data from pregnancy registries, clinical trials, pharmacovigilance cases, and published literature are too limited to draw any conclusions, but they do not clearly indicate increased birth defects or miscarriage associated with inadvertent teriflunomide exposure in the early first trimester when followed by an accelerated elimination procedure
+ 
+  <content styleCode="italics">[see Clinical Considerations and Data].</content>There are no human data pertaining to exposures later in the first trimester or beyond. 
+  <br/>  In the US general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively. The background risk of major birth defects and miscarriage in the indicated population is unknown. 
+  <br/>
+                           <content styleCode="underline">Clinical Considerations</content>
+                           <br/>  Fetal/Neonatal adverse reactions 
+  <br/>  Lowering the plasma concentration of teriflunomide by instituting an accelerated drug elimination procedure as soon as pregnancy is detected may decrease the risk to the fetus from teriflunomide. The accelerated drug elimination procedure includes verification that the plasma teriflunomide concentration is less than 0.02 mg/L
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>) and Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+ 
+  </content>
+                           <br/>
+                           <content styleCode="underline">Data</content>
+                           <br/>  Human data 
+  <br/>  Available human data are limited. Prospectively reported data (from clinical trials and postmarketing reports) from &gt;150 pregnancies in patients treated with teriflunomide and &gt;300 pregnancies in patients treated with leflunomide have not demonstrated an increased rate of congenital malformations or miscarriage following teriflunomide exposure in the early first trimester when followed by an accelerated elimination procedure. Specific patterns of major congenital malformations in humans have not been observed. Limitations of these data include an inadequate number of reported pregnancies from which to draw conclusions, the short duration of drug exposure in reported pregnancies, which precludes a full evaluation of the fetal risks, incomplete reporting, and the inability to control for confounders (such as underlying maternal disease and use of concomitant medications). 
+  <br/>  Animal data 
+  <br/>  When teriflunomide (oral doses of 1, 3, or 10 mg/kg/day) was administered to pregnant rats throughout the period of organogenesis, high incidences of fetal malformation (primarily craniofacial, and axial and appendicular skeletal defects) and fetal death were observed at doses not associated with maternal toxicity. Adverse effects on fetal development were observed following dosing at various stages throughout organogenesis. Maternal plasma exposure at the no-effect level (1 mg/kg/day) for fetal developmental toxicity in rats was less than that in humans at the maximum recommended human dose (MRHD, 14 mg/day). 
+  <br/>  Administration of teriflunomide (oral doses of 1, 3.5, or 12 mg/kg/day) to pregnant rabbits throughout organogenesis resulted in high incidences of fetal malformation (primarily craniofacial, and axial and appendicular skeletal defects) and fetal death at doses associated with minimal maternal toxicity. Maternal plasma exposure at the no-effect dose (1 mg/kg/day) for fetal developmental toxicity in rabbits was less than that in humans at the MRHD. 
+  <br/>  In studies in which teriflunomide (oral doses of 0.05, 0.1, 0.3, 0.6, or 1 mg/kg/day) was administered to rats during gestation and lactation, decreased growth, eye and skin abnormalities, and high incidences of malformation (limb defects) and postnatal death were observed in the offspring at doses not associated with maternal toxicity. Maternal plasma exposure at the no-effect dose for prenatal and postnatal developmental toxicity in rats (0.10 mg/kg/day) was less than that in humans at the MRHD. 
+  <br/>  In animal reproduction studies of leflunomide, embryolethality and teratogenic effects were observed in pregnant rat and rabbit at or below clinically relevant plasma teriflunomide exposures (AUC). In published reproduction studies in pregnant mice, leflunomide was embryolethal and increased the incidence of malformations (craniofacial, axial skeletal, heart and great vessel). Supplementation with exogenous uridine reduced the teratogenic effects in pregnant mice, suggesting that the mode of action (inhibition of mitochondrial enzyme dihydroorotate dehydrogenase) is the same for therapeutic efficacy and developmental toxicity. 
+  <br/>  At recommended doses in humans, teriflunomide and leflunomide result in a similar range of plasma concentrations of teriflunomide.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_8.2">
+                     <id root="5e7f1c5f-437a-edeb-e063-6294a90a03db"/>
+                     <code code="34079-4" codeSystem="2.16.840.1.113883.6.1" displayName="LABOR &amp; DELIVERY SECTION"/>
+                     <title>8.2 Lactation</title>
+                     <text>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                           <br/>  There are no data on the presence of teriflunomide in human milk, the effects on the breastfed infant, or the effects on milk production. Teriflunomide was detected in rat milk following a single oral dose. Because of the potential for adverse reactions in a breastfed infant from teriflunomide, women should not breastfeed during treatment with teriflunomide.
+ 
+  <content styleCode="underline"> </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_8.3">
+                     <id root="5e7f1c5f-437b-edeb-e063-6294a90a03db"/>
+                     <code code="34080-2" codeSystem="2.16.840.1.113883.6.1" displayName="NURSING MOTHERS SECTION"/>
+                     <title>8.3 Females and Males of Reproductive Potential</title>
+                     <text>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="underline">Pregnancy Testing</content>
+                           <br/>  Exclude pregnancy prior to initiation of treatment with teriflunomide in females of reproductive potential. Advise females to notify their healthcare provider immediately if pregnancy occurs or is suspected during treatment
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.2">5.2</linkHtml>,
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>) and Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.1">8.1</linkHtml>)].
+ 
+  </content>
+                           <br/>
+                           <content styleCode="underline">Contraception</content>
+                           <br/>  Females 
+  <br/>  Females of reproductive potential should use effective contraception while taking teriflunomide. If teriflunomide is discontinued, use of contraception should be continued until it is verified that plasma concentrations of teriflunomide are less than 0.02 mg/L (0.02 mcg/mL, the level expected to have minimal fetal risk, based on animal data). 
+  <br/>  Females of reproductive potential who wish to become pregnant should discontinue teriflunomide and undergo an accelerated elimination procedure. Effective contraception should be used until it is verified that plasma concentrations of teriflunomide are less than 0.02 mg/L (0.02 mcg/mL)
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.2">5.2</linkHtml>,
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>) and Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.1">8.1</linkHtml>)].
+ 
+  </content>
+                           <br/>  Males 
+  <br/>  Teriflunomide is detected in human semen. Animal studies to specifically evaluate the risk of male mediated fetal toxicity have not been conducted. To minimize any possible risk, men not wishing to father a child and their female partners should use effective contraception. Men wishing to father a child should discontinue use of teriflunomide and either undergo an accelerated elimination procedure or wait until verification that the plasma teriflunomide concentration is less than 0.02 mg/L (0.02 mcg/mL)
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_8.4">
+                     <id root="5e7f1c5f-437c-edeb-e063-6294a90a03db"/>
+                     <code code="34081-0" codeSystem="2.16.840.1.113883.6.1" displayName="PEDIATRIC USE SECTION"/>
+                     <title>8.4 Pediatric Use</title>
+                     <text>
+                        <br/>
+                        <paragraph>Safety and effectiveness in pediatric patients have not been established. Effectiveness of teriflunomide for the treatment of relapsing form of multiple sclerosis in pediatric patients (10 to 17 years of age) was not established in an adequate and well-controlled clinical study in 166 patients (109 patients received once-daily doses of teriflunomide and 57 patients received placebo) for up to 96 weeks. 
+  <br/>  Pancreatitis has been reported in adults in the postmarketing setting, but appears to occur at higher frequency in the pediatric population. In this pediatric study, cases of pancreatitis were reported in 1.8% (2/109) of patients who received teriflunomide compared to no patients in the placebo group. All patients in the pediatric trial recovered or were recovering after treatment discontinuation and accelerated elimination procedure
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.12">5.12</linkHtml>)].
+ 
+  </content>
+                           <br/>  Additionally, elevated or abnormal blood creatine phosphokinase was reported in 6.4% of pediatric patients who received teriflunomide compared to no patients in the placebo group.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Juvenile Animal Toxicity Data</content>
+                           <br/>  Oral administration of teriflunomide (0, 0.3, 3, or 6 mg/kg/day) to young rats on postnatal days 21 to 70 resulted in suppression of immune function (T-cell dependent antibody response) at the mid and high doses, and adverse effects on male reproductive organs (reduced sperm count) and altered neurobehavioral function (increased locomotor activity) at the high dose. At the no-effect dose (0.3 mg/kg/day) for developmental toxicity in juvenile rats, plasma exposures were less than those in pediatric patients at the doses of teriflunomide tested in the clinical study.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_8.5">
+                     <id root="5e7f1c5f-437d-edeb-e063-6294a90a03db"/>
+                     <code code="34082-8" codeSystem="2.16.840.1.113883.6.1" displayName="GERIATRIC USE SECTION"/>
+                     <title>8.5 Geriatric Use</title>
+                     <text>
+                        <paragraph>Clinical studies of teriflunomide did not include patients over 65 years old.</paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_8.6">
+                     <id root="5e7f1c5f-437e-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.6 Hepatic Impairment</title>
+                     <text>
+                        <br/>
+                        <paragraph>No dosage adjustment is necessary for patients with mild and moderate hepatic impairment. The pharmacokinetics of teriflunomide in severe hepatic impairment has not been evaluated.</paragraph>
+                        <paragraph>Teriflunomide is contraindicated in patients with severe hepatic impairment
+ 
+  <content styleCode="italics">[see Contraindications (
+  
+   <linkHtml href="#Section_4">4</linkHtml>), Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.1">5.1</linkHtml>), and Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_8.7">
+                     <id root="5e7f1c5f-437f-edeb-e063-6294a90a03db"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.7 Renal Impairment</title>
+                     <text>
+                        <paragraph>No dosage adjustment is necessary for patients with mild, moderate, and severe renal impairment
+ 
+  <content styleCode="italics">[see Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_10">
+               <id root="5e7f1c5f-4380-edeb-e063-6294a90a03db"/>
+               <code code="34088-5" codeSystem="2.16.840.1.113883.6.1" displayName="OVERDOSAGE SECTION"/>
+               <title>10 OVERDOSAGE</title>
+               <text>
+                  <br/>
+                  <paragraph>There is no experience regarding teriflunomide overdose or intoxication in humans. Teriflunomide 70 mg daily up to 14 days was well tolerated by healthy subjects.</paragraph>
+                  <paragraph>In the event of clinically significant overdose or toxicity, cholestyramine or activated charcoal is recommended to accelerate elimination
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+ 
+  </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_11">
+               <id root="5e7f1c5f-4381-edeb-e063-6294a90a03db"/>
+               <code code="34089-3" codeSystem="2.16.840.1.113883.6.1" displayName="DESCRIPTION SECTION"/>
+               <title>11 DESCRIPTION</title>
+               <text>
+                  <br/>
+                  <paragraph>   
+  <br/>  Teriflunomide is an oral de novo pyrimidine synthesis inhibitor of the DHO-DH enzyme, with the chemical name (Z)-2-Cyano-3-hydroxy-but-2-enoic acid-(4-trifluoromethylphenyl)-amide. Its molecular weight is 270.20, and the molecular formula is C
+ 
+  <sub>12</sub>H
+ 
+  <sub>9</sub>F
+ 
+  <sub>3</sub>N
+ 
+  <sub>2</sub>O
+ 
+  <sub>2</sub>with the following chemical structure:
+
+ </paragraph>
+                  <br/>
+                  <renderMultiMedia referencedObject="MM1"/>
+                  <br/>
+                  <paragraph>Teriflunomide is an off white to white powder that is slightly soluble in dimethylformamide. 
+  <br/>  Teriflunomide is formulated as film-coated tablets for oral administration. Teriflunomide tablets contain 7 mg or 14 mg of teriflunomide and the following inactive ingredients: colloidal silicon dioxide, corn starch, hydroxypropyl cellulose, lactose monohydrate, magnesium stearate, microcrystalline cellulose and sodium starch glycolate. The film coating includes hypromellose, polyethylene glycol, talc, titanium dioxide, and yellow iron oxide (for 7 mg).
+ </paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+               <component>
+                  <observationMedia ID="MM1">
+                     <text>teriflunamidestructure</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="teriflunamidestructure.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_12">
+               <id root="5e7f1c5f-4382-edeb-e063-6294a90a03db"/>
+               <code code="34090-1" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL PHARMACOLOGY SECTION"/>
+               <title>12 CLINICAL PHARMACOLOGY</title>
+               <effectiveTime value="20260404"/>
+               <component>
+                  <section ID="Section_12.1">
+                     <id root="5e7f1c5f-4383-edeb-e063-6294a90a03db"/>
+                     <code code="43679-0" codeSystem="2.16.840.1.113883.6.1" displayName="MECHANISM OF ACTION SECTION"/>
+                     <title>12.1 Mechanism of Action</title>
+                     <text>
+                        <br/>
+                        <paragraph>Teriflunomide, an immunomodulatory agent with anti-inflammatory properties, inhibits dihydroorotate dehydrogenase, a mitochondrial enzyme involved in de novo pyrimidine synthesis. The exact mechanism by which teriflunomide exerts its therapeutic effect in multiple sclerosis is unknown but may involve a reduction in the number of activated lymphocytes in CNS.</paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_12.2">
+                     <id root="5e7f1c5f-4384-edeb-e063-6294a90a03db"/>
+                     <code code="43681-6" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACODYNAMICS SECTION"/>
+                     <title>12.2 Pharmacodynamics</title>
+                     <text>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="underline">Potential to Prolong the QT Interval</content>
+                           <br/>  In a placebo-controlled thorough QT study performed in healthy adult subjects, there was no evidence that teriflunomide caused QT interval prolongation of clinical significance (i.e., the upper bound of the 90% confidence interval for the largest placebo-adjusted, baseline-corrected QTc was below 10 ms).
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Section_12.3">
+                     <id root="5e7f1c5f-4385-edeb-e063-6294a90a03db"/>
+                     <code code="43682-4" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACOKINETICS SECTION"/>
+                     <title>12.3 Pharmacokinetics</title>
+                     <text>
+                        <br/>
+                        <br/>
+                        <paragraph>Teriflunomide is the principal active metabolite of leflunomide and is responsible for leflunomide’s activity
+ 
+  <content styleCode="italics">in vivo</content>. At recommended doses, teriflunomide and leflunomide result in a similar range of plasma concentrations of teriflunomide. 
+  <br/>  Based on a population analysis of teriflunomide in healthy adult volunteers and adult MS patients, median t
+ 
+  <sub>1/2</sub> was approximately 18 and 19 days after repeated doses of 7 mg and 14 mg respectively. It takes approximately 3 months respectively to reach steady-state concentrations. The estimated AUC accumulation ratio is approximately 30 after repeated doses of 7 or 14 mg.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Absorption</content>
+                           <br/>  Median time to reach maximum plasma concentrations is between 1 to 4 hours post dose following oral administration of teriflunomide.
+
+ </paragraph>
+                        <paragraph>Food does not have a clinically relevant effect on teriflunomide pharmacokinetics.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Distribution</content>
+                           <br/>  Teriflunomide is extensively bound to plasma protein (&gt;99%) and is mainly distributed in plasma. The volume of distribution is 11 L after a single intravenous (IV) administration.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Metabolism</content>
+                           <br/>  Teriflunomide is the major circulating moiety detected in plasma. The primary biotransformation pathway to minor metabolites of teriflunomide is hydrolysis, with oxidation being a minor pathway. Secondary pathways involve oxidation, N-acetylation and sulfate conjugation.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Elimination</content>
+                           <br/>  Teriflunomide is eliminated mainly through direct biliary excretion of unchanged drug as well as renal excretion of metabolites. Over 21 days, 60.1% of the administered dose is excreted via feces (37.5%) and urine (22.6%). After an accelerated elimination procedure with cholestyramine, an additional 23.1% was recovered (mostly in feces). After a single IV administration, the total body clearance of teriflunomide is 30.5 mL/h.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Drug Interaction Studies</content>
+                           <br/>  Teriflunomide is not metabolized by Cytochrome P450 or flavin monoamine oxidase enzymes.
+
+ </paragraph>
+                        <paragraph>The potential effect of teriflunomide on other drugs</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">CYP2C8 substrates</content>
+                           <br/>  There was an increase in mean repaglinide C
+ 
+  <sub>max</sub>and AUC (1.7- and 2.4-fold, respectively) following repeated doses of teriflunomide and a single dose of 0.25 mg repaglinide, suggesting that teriflunomide is an inhibitor of CYP2C8
+ 
+  <content styleCode="italics">in vivo</content>. The magnitude of interaction could be higher at the recommended repaglinide dose
+ 
+  <content styleCode="italics">[see Drug Interactions (
+  
+   <linkHtml href="#Section_7">7</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">CYP1A2 substrates</content>
+                           <br/>  Repeated doses of teriflunomide decreased mean C
+ 
+  <sub>max</sub>and AUC of caffeine by 18% and 55%, respectively, suggesting that teriflunomide may be a weak inducer of CYP1A2
+ 
+  <content styleCode="italics">in vivo [see Drug Interactions (
+  
+   <linkHtml href="#Section_7">7</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">OAT3 substrates</content>
+                           <br/>  There was an increase in mean cefaclor C
+ 
+  <sub>max</sub>and AUC (1.43- and 1.54-fold, respectively), following repeated doses of teriflunomide, suggesting that teriflunomide is an inhibitor of organic anion transporter 3 (OAT3)
+ 
+  <content styleCode="italics">in vivo</content>
+                           <content styleCode="italics">[see Drug Interactions (
+  
+   <linkHtml href="#Section_7">7</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">BCRP and OATP1B1/1B3 substrates</content>
+                           <br/>  There was an increase in mean rosuvastatin C
+ 
+  <sub>max</sub>and AUC (2.65- and 2.51-fold, respectively) following repeated doses of teriflunomide, suggesting that teriflunomide is an inhibitor of BCRP transporter and organic anion transporting polypeptide 1B1 and 1B3 (OATP1B1/1B3)
+ 
+  <content styleCode="italics">[see Drug Interactions (
+  
+   <linkHtml href="#Section_7">7</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Oral contraceptives</content>
+                           <br/>  There was an increase in mean ethinylestradiol C
+ 
+  <sub>max</sub>and AUC
+ 
+  <sub>0 to 24</sub>(1.58- and 1.54-fold, respectively) and levonorgestrel C
+ 
+  <sub>max</sub>and AUC
+ 
+  <sub>0 to 24</sub>(1.33- and 1.41-fold, respectively) following repeated doses of teriflunomide
+ 
+  <content styleCode="italics">[see Drug Interactions (
+  
+   <linkHtml href="#Section_7">7</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                        <paragraph>Teriflunomide did not affect the pharmacokinetics of bupropion (a CYP2B6 substrate), midazolam (a CYP3A4 substrate), S-warfarin (a CYP2C9 substrate), omeprazole (a CYP2C19 substrate), and metoprolol (a CYP2D6 substrate).</paragraph>
+                        <paragraph>The potential effect of other drugs on teriflunomide</paragraph>
+                        <paragraph>Potent CYP and transporter inducers: Rifampin did not affect the pharmacokinetics of teriflunomide.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Specific Populations</content>
+                           <br/>  Hepatic impairment 
+  <br/>  Mild and moderate hepatic impairment had no impact on the pharmacokinetics of teriflunomide. The pharmacokinetics of teriflunomide in severe hepatic impairment has not been evaluated
+ 
+  <content styleCode="italics">[see Contraindications (
+  
+   <linkHtml href="#Section_4">4</linkHtml>), Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.1">5.1</linkHtml>), and Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.6">8.6</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                        <paragraph>Renal impairment 
+  <br/>  Severe renal impairment had no impact on the pharmacokinetics of teriflunomide
+ 
+  <content styleCode="italics">[see Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.7">8.7</linkHtml>)].
+ 
+  </content>
+                        </paragraph>
+                        <paragraph>Gender 
+  <br/>  In a population analysis, the clearance rate for teriflunomide is 23% less in females than in males.
+ </paragraph>
+                        <paragraph>Race 
+  <br/>  Effect of race on the pharmacokinetics of teriflunomide cannot be adequately assessed due to a low number of patients who self-identiﬁed as Black or African American, Asian, or other races in the clinical trials.
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_13">
+               <id root="5e7f1c5f-4386-edeb-e063-6294a90a03db"/>
+               <code code="43680-8" codeSystem="2.16.840.1.113883.6.1" displayName="NONCLINICAL TOXICOLOGY SECTION"/>
+               <title>13 NONCLINICAL TOXICOLOGY</title>
+               <effectiveTime value="20260404"/>
+               <component>
+                  <section ID="Section_13.1">
+                     <id root="5e7f1c5f-4387-edeb-e063-6294a90a03db"/>
+                     <code code="34083-6" codeSystem="2.16.840.1.113883.6.1" displayName="CARCINOGENESIS &amp; MUTAGENESIS &amp; IMPAIRMENT OF FERTILITY SECTION"/>
+                     <title>13.1 Carcinogenesis, Mutagenesis, Impairment of Fertility</title>
+                     <text>
+                        <br/>
+                        <paragraph>
+                           <content styleCode="underline">Carcinogenesis</content>
+                           <br/>  No evidence of carcinogenicity was observed in lifetime carcinogenicity bioassays in mouse and rat. In mouse, teriflunomide was administered orally at doses up to 12 mg/kg/day for up to 95 to 104 weeks; plasma teriflunomide exposures (AUC) at the highest dose tested are approximately 3 times that in humans at the maximum recommended human dose (MRHD, 14 mg/day). In rat, teriflunomide was administered orally at doses up to 4 mg/kg/day for up to 97 to 104 weeks; plasma teriflunomide AUCs at the highest doses tested are less than that in humans at the MRHD. 
+  <br/>
+                           <content styleCode="underline">Mutagenesis</content>
+                           <br/>  Teriflunomide was negative in the
+ 
+  <content styleCode="italics">in vitro</content>bacterial reverse mutation (Ames) assay, the
+ 
+  <content styleCode="italics">in vitro</content>HPRT assay, and in
+ 
+  <content styleCode="italics">in vivo</content>micronucleus and chromosomal aberration assays. Teriflunomide was positive in an
+ 
+  <content styleCode="italics">in vitro</content>chromosomal aberration assay in human lymphocytes, with and without metabolic activation. Addition of uridine (to supplement the pyrimidine pool) reduced the magnitude of the clastogenic effect; however, teriflunomide was positive in the
+ 
+  <content styleCode="italics">in vitro</content>chromosomal aberration assay, even in the presence of uridine. 
+  <br/>  4-Trifluoromethylaniline (4-TFMA), a minor metabolite of teriflunomide, was positive in the 
+ 
+  <content styleCode="italics">in vitro</content>bacterial reverse mutation (Ames) assay, the
+ 
+  <content styleCode="italics">in vitro</content>HPRT assay, and the
+ 
+  <content styleCode="italics">in vitro</content>chromosomal aberration assay in mammalian cells. 4-TFMA was negative in
+ 
+  <content styleCode="italics">in vivo</content>micronucleus and chromosomal aberration assays. 
+  <br/>
+                           <content styleCode="underline">Impairment of Fertility</content>
+                           <br/>  Oral administration of teriflunomide (0, 1, 3, 10 mg/kg/day) to male rats prior to and during mating (to untreated females) resulted in no adverse effects on fertility; however, reduced epididymal sperm count was observed at the mid and high doses tested. The no-effect dose for reproductive toxicity in male rats (1 mg/kg) is less than the MRHD on a mg/m
+ 
+  <sup>2</sup>basis. 
+  <br/>  Oral administration of teriflunomide (0, 0.84, 2.6, 8.6 mg/kg/day) to female rats, prior to and during mating (to untreated males) and continuing to gestation day 6, resulted in embryolethality, reduced fetal body weight, and/or malformations at all doses tested. Due to marked embryolethality at the highest dose tested, no fetuses were available for evaluation. The lowest dose tested is less than the MRHD on a mg/m
+ 
+  <sup>2</sup>basis.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20260404"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_14">
+               <id root="5e7f1c5f-4388-edeb-e063-6294a90a03db"/>
+               <code code="34092-7" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL STUDIES SECTION"/>
+               <title>14 CLINICAL STUDIES</title>
+               <text>
+                  <br/>
+                  <paragraph>Four randomized, controlled, double-blind clinical trials established the efficacy of teriflunomide in patients with relapsing forms of multiple sclerosis.  
+  <br/>  Study 1 was a double-blind, placebo-controlled clinical trial that evaluated once daily doses of teriflunomide tablet 7 mg and teriflunomide tablet 14 mg for up to 26 months in patients with relapsing forms of multiple sclerosis. Patients were required to have a diagnosis of multiple sclerosis exhibiting a relapsing clinical course, with or without progression, and to have experienced at least one relapse over the year preceding the trial or at least two relapses over the two years preceding the trial. Patients were required not to have received interferon-beta for at least four months, or any other multiple sclerosis medication for at least six months before entering the study, nor were these medications permitted during the study. Neurological evaluations were to be performed at screening, every 12 weeks until week 108, and after suspected relapses. MRI was to be performed at screening, and at week 24, 48, 72, and 108. The primary endpoint was the annualized relapse rate (ARR).  
+  <br/>  In Study 1, 1088 patients were randomized to receive teriflunomide 7 mg (n=366), teriflunomide 14 mg (n=359), or placebo (n=363). At entry, patients had an Expanded Disability Status Scale (EDSS) score ≤5.5. Patients had a mean age of 38 years, mean disease duration of 5 years, and mean EDSS at baseline of 2.7. A total of 91% of patients had relapsing remitting multiple sclerosis, and 9% had a progressive form of multiple sclerosis with relapses. The mean duration of treatment was 635, 627, and 631 days for teriflunomide 7 mg, teriflunomide 14 mg, and placebo, respectively. The percentage of patients who completed the study treatment period was 75%, 73%, and 71% for teriflunomide 7 mg, teriflunomide 14 mg, and placebo, respectively.  
+  <br/>  There was a statistically significant reduction in ARR for patients who received teriflunomide 7 mg or teriflunomide 14 mg, compared to patients who received placebo (see Table 2). There was a consistent reduction of the ARR noted in subgroups defined by sex, age group, prior multiple sclerosis therapy, and baseline disease activity.  
+  <br/>  There was a statistically significant reduction in the relative risk of disability progression at week 108 sustained for 12 weeks (as measured by at least a 1-point increase from baseline EDSS ≤5.5 or a 0.5 point increase for those with a baseline EDSS &gt;5.5) in the teriflunomide 14 mg group compared to placebo (see Table 2 and Figure 1).  
+  <br/>  The effect of teriflunomide on several magnetic resonance imaging (MRI) variables, including the total lesion volume of T2 and hypointense T1 lesions, was assessed in Study 1. The change in total lesion volume from baseline was significantly lower in the teriflunomide 7 mg and teriflunomide 14 mg groups than in the placebo group. Patients in both teriflunomide groups had significantly fewer gadolinium-enhancing lesions per T1-weighted scan than those in the placebo group (see Table 2). 
+  <br/>
+                     <content styleCode="bold">Table 2: Clinical and MRI Results of Study 1 </content>
+                  </paragraph>
+                  <br/>
+                  <br/>
+                  <br/>
+                  <table cellspacing="0" cellpadding="0" border="0" width="0">
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <tbody>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">  
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">
+                              <content styleCode="bold">Teriflunomide</content>
+                              <br/>
+                              <content styleCode="bold">7 mg</content>
+                              <br/>
+                              <content styleCode="bold">N=365</content>
+                              <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">
+                              <content styleCode="bold">Teriflunomide</content>
+                              <br/>
+                              <content styleCode="bold">14 mg</content>
+                              <br/>
+                              <content styleCode="bold">N=358</content>
+                              <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">
+                              <content styleCode="bold">Placebo</content>
+                              <br/>
+                              <content styleCode="bold">N=363</content>
+                              <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td colspan="4" styleCode="Lrule Rrule" valign="middle">
+                              <content styleCode="bold">Clinical Endpoints</content>
+                              <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">Annualized relapse rate 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.370 
+     <br/>  (p=0.0002) 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.369 
+     <br/>  (p=0.0005) 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.539 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">Relative risk reduction 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">31% 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">31% 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">- 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">Percent of patients remaining relapse-free at week 108 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">53.7% 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">56.5% 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">45.6% 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">Percent disability progression at week 108 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">21.7% 
+     <br/>  (p=0.084) 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">20.2% 
+     <br/>  (p=0.028) 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">27.3% 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">Hazard ratio 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.76 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.70 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">- 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td colspan="4" styleCode="Lrule Rrule" valign="middle">
+                              <content styleCode="bold">MRI Endpoints</content>
+                              <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">Median change from baseline in Total lesion volume
+    
+     <sup>*</sup>(mL) at week 108 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.755 
+     <br/>  (p=0.0317)
+    
+     <sup>†</sup>
+                              <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.345 
+     <br/>  (p=0.0003)
+    
+     <sup>†</sup>
+                              <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">1.127 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Lrule Rrule" valign="middle">Mean number of Gd-enhancing T1-lesions per scan 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.570 
+     <br/>  (p&lt;0.0001) 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.261 
+     <br/>  (p&lt;0.0001) 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">1.331 
+     <br/>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <br/>
+                  <paragraph>
+                     <sup>*</sup>Total lesion volume: sum of T2 and hypointense T1 lesion volume in mL  
+  <br/>
+                     <sup>†</sup>p-values based on cubic root transformed data for total lesion volume 
+  <br/>
+                     <br/>
+                     <content styleCode="bold">Figure 1: Kaplan-Meier Plot of Time to Disability Progression Sustained for 12 Weeks   (Study 1)</content>
+                  </paragraph>
+                  <br/>
+                  <renderMultiMedia referencedObject="MM2"/>
+                  <paragraph>
+                     <content styleCode="bold"> </content>
+                  </paragraph>
+                  <br/>
+                  <br/>
+                  <table cellspacing="0" cellpadding="0" border="0" width="0">
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <tbody>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="top">
+                              <content styleCode="bold">Number at Risk</content>
+                              <br/>
+                           </td>
+                           <td colspan="10" align="center" styleCode="Rrule" valign="top">
+                              <content styleCode="bold">Weeks</content>
+                              <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="top">Placebo 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">363 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">336 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="top">306 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">279 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">258 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">242 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">224 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">211 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">200 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">160 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="top">7 mg Teriflunomide 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">365 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">343 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="top">309 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">290 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">266 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">252 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">238 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">234 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">224 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">178 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Lrule Rrule" valign="top">14 mg Teriflunomide 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">358 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">329 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="top">302 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">285 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">262 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">251 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">234 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">227 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">217 
+     <br/>
+                           </td>
+                           <td align="justify" styleCode="Rrule" valign="top">175 
+     <br/>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>Study 2 was a double-blind, placebo-controlled clinical trial that evaluated once daily doses of teriflunomide 7 mg and teriflunomide 14 mg for up to 40 months in patients with relapsing forms of multiple sclerosis. Patients were required to have a diagnosis of multiple sclerosis exhibiting a relapsing clinical course and to have experienced at least one relapse over the year preceding the trial, or at least two relapses over the two years preceding the trial. Patients were required not to have received any multiple sclerosis medication for at least three months before entering the trial, nor were these medications permitted during the trial. Neurological evaluations were to be performed at screening, every 12 weeks until completion, and after every suspected relapse. The primary end point was the ARR.  
+  <br/>  A total of 1165 patients received teriflunomide 7 mg (n=407), teriflunomide 14 mg (n=370), or placebo (n=388). Patients had a mean age of 38 years, a mean disease duration of 5 years, and a mean EDSS at baseline of 2.7. A total of 98% of patients had relapsing remitting multiple sclerosis, and 2% had a progressive form of multiple sclerosis with relapses. The mean duration of treatment was 552, 567, and 571 days for teriflunomide 7 mg, teriflunomide 14 mg, and placebo, respectively. The percentage of patients who completed the study treatment period was 67%, 66%, and 68% for teriflunomide 7 mg, teriflunomide 14 mg, and placebo, respectively.  
+  <br/>  There was a statistically significant reduction in the ARR for patients who received teriflunomide 7 mg or teriflunomide 14 mg compared to patients who received placebo (see Table 3). There was a consistent reduction of the ARR noted in subgroups defined by sex, age group, prior multiple sclerosis therapy, and baseline disease activity.  
+  <br/>  There was a statistically significant reduction in the relative risk of disability progression at week 108 sustained for 12 weeks (as measured by at least a 1-point increase from baseline EDSS ≤5.5 or a 0.5 point increase for those with a baseline EDSS&gt; 5.5) in the teriflunomide 14 mg group compared to placebo (see Table 3 and Figure 2).  
+  <br/>
+                     <content styleCode="bold">Table 3: Clinical Results of Study 2</content>
+                  </paragraph>
+                  <br/>
+                  <table cellspacing="0" cellpadding="0" border="0" width="100%">
+                     <col width="46.2%"/>
+                     <col width="20.62%"/>
+                     <col width="20.62%"/>
+                     <col width="12.56%"/>
+                     <tbody>
+                        <tr styleCode="Botrule">
+                           <td align="center" styleCode="Lrule Rrule" valign="middle">  
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">
+                              <content styleCode="bold">Teriflunomide</content>
+                              <br/>
+                              <content styleCode="bold">7 mg</content>
+                              <br/>
+                              <content styleCode="bold">N=407</content>
+                              <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">
+                              <content styleCode="bold">Teriflunomide</content>
+                              <br/>
+                              <content styleCode="bold">14 mg</content>
+                              <br/>
+                              <content styleCode="bold">N=370</content>
+                              <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">
+                              <content styleCode="bold">Placebo</content>
+                              <br/>
+                              <content styleCode="bold">N=388</content>
+                              <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td colspan="4" styleCode="Lrule Rrule" valign="middle">
+                              <content styleCode="bold">Clinical Endpoints</content>
+                              <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">Annualized relapse rate 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.389 
+     <br/>  (p=0.0183) 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.319 
+     <br/>  (p=0.0001) 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.501 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">Relative risk reduction 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">22% 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">36% 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">- 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">Percent of patients remaining relapse- 
+     <br/>  free at week 108 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">58.2% 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">57.1% 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">46.8% 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">Percent disability progression at 
+     <br/>  week 108 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">21.1% 
+     <br/>  (p=0.762) 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">15.8% 
+     <br/>  (p=0.044) 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">19.7% 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Lrule Rrule" valign="middle">Hazard ratio 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.96 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">0.69 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">- 
+     <br/>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>
+                     <content styleCode="bold">Figure 2: Kaplan-Meier Plot of Time to Disability Progression Sustained for 12 Weeks   (Study 2)</content>
+                  </paragraph>
+                  <br/>
+                  <renderMultiMedia referencedObject="MM3"/>
+                  <br/>
+                  <br/>
+                  <table cellspacing="0" cellpadding="0" border="0" width="0">
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <col width=""/>
+                     <tbody>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">
+                              <content styleCode="bold">Number at Risk</content>
+                              <br/>
+                           </td>
+                           <td colspan="10" align="center" styleCode="Rrule" valign="middle">
+                              <content styleCode="bold">Weeks</content>
+                              <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">Placebo 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">388 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">354 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">325 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">295 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">271 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">241 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">195 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">156 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">128 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">83 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td styleCode="Lrule Rrule" valign="middle">7 mg Teriflunomide 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">406 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">375 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">337 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">314 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">286 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">248 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">202 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">163 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">114 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">77 
+     <br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td styleCode="Lrule Rrule" valign="middle">14 mg Teriflunomide 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">370 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">340 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">310 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">286 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">267 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">245 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">211 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">162 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">124 
+     <br/>
+                           </td>
+                           <td align="center" styleCode="Rrule" valign="middle">87 
+     <br/>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>Study 3
+ 
+  <content styleCode="bold"/>was a double-blind, placebo-controlled clinical trial that evaluated once daily doses of teriflunomide 7 mg and teriflunomide 14 mg for up to 108 weeks in patients with relapsing multiple sclerosis. Patients were required to have had a first clinical event consistent with acute demyelination occurring within 90 days of randomization with 2 or more T2 lesions at least 3 mm in diameter that were characteristic of multiple sclerosis. A total of 614 patients received teriflunomide 7 mg (n=203), teriflunomide 14 mg (n=214), or placebo (n=197). Patients had a mean age of 32 years, EDSS at baseline of 1.7, and mean disease duration of two months. The proportion of patients free of relapse was greater in the teriflunomide 7 mg (70.5%, p &lt;0.05) and teriflunomide 14 mg (72.2%, p &lt;0.05) groups than in the placebo group (61.7%).  
+  <br/>  The effect of teriflunomide on MRI activity was also demonstrated in Study 4, a randomized, double-blind, placebo-controlled clinical trial of multiple sclerosis patients with relapse. In Study 4, MRI was to be performed at baseline, 6 weeks, 12 weeks, 18 weeks, 24 weeks, 30 weeks, and 36 weeks after treatment initiation. A total of 179 patients were randomized to teriflunomide 7 mg (n=61), teriflunomide 14 mg (n=57), or placebo (n= 61). Baseline demographics were consistent across treatment groups. The primary endpoint was the average number of unique active lesions/MRI scan during treatment. The mean number of unique active lesions per brain MRI scan during the 36-week treatment period was lower in patients treated with teriflunomide 7 mg (1.06) and teriflunomide 14 mg (0.98) as compared to placebo (2.69), the difference being statistically significant for both (p=0.0234 and p=0.0052, respectively).
+
+ </paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+               <component>
+                  <observationMedia ID="MM2">
+                     <text>teriflunamidefigure1</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="teriflunamidefigure1.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="MM3">
+                     <text>teriflunamidefigure2</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="teriflunamidefigure2.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_17">
+               <id root="5e7f1c5f-4389-edeb-e063-6294a90a03db"/>
+               <code code="34069-5" codeSystem="2.16.840.1.113883.6.1" displayName="HOW SUPPLIED SECTION"/>
+               <title>16 HOW SUPPLIED/STORAGE AND HANDLING</title>
+               <text>
+                  <br/>
+                  <paragraph>Teriflunomide is available as 7 mg and 14 mg tablets. 
+  <br/>  Teriflunomide tablets, 7 mg are light yellow to yellow colored, round shaped, biconvex, film-coated tablets debossed with 'H' on one side and 'T19' on the other side. 
+  <br/>  Bottle of 30 tablets                                    NDC  82249-
+ 
+  <content styleCode="bold">111</content>-30 
+  <br/>  Teriflunomide tablets, 14 mg are white to off white colored, round shaped, biconvex, film-coated tablets debossed with 'H' on one side and 'T41' on the other side. 
+  <br/>  Bottle of 30 tablets                                    NDC 82249-
+ 
+  <content styleCode="bold">112</content>-30 
+  <br/>  Store at 20°C to 25°C (68°F to 77°F); excursions permitted between 15°C to 30°C (59°F to 86°F) [see USP Controlled Room Temperature].
+
+ </paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_16">
+               <id root="5e7f1c5f-438a-edeb-e063-6294a90a03db"/>
+               <code code="34076-0" codeSystem="2.16.840.1.113883.6.1" displayName="INFORMATION FOR PATIENTS SECTION"/>
+               <title>17 PATIENT COUNSELING INFORMATION</title>
+               <text>
+                  <br/>
+                  <paragraph>Advise the patient to read the FDA-approved patient labeling (Medication Guide).</paragraph>
+                  <paragraph>A Medication Guide is required for distribution with teriflunomide tablets.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Hepatotoxicity</content>
+                     <br/>  Inform patients that teriflunomide may cause liver injury, which can be life-threatening, and that their liver enzymes will be checked before starting teriflunomide and at least monthly for 6 months after starting teriflunomide
+ 
+  <content styleCode="italics">[see Dosage and Administration (
+  
+   <linkHtml href="#Section_2">2</linkHtml>) and Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.1">5.1</linkHtml>)].
+ 
+  </content>Advise patients that they should contact their physician if they have any unexplained nausea, vomiting, abdominal pain, fatigue, anorexia, or jaundice and/or dark urine.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Embryofetal Toxicity</content>
+                     <br/>  • Advise females of reproductive potential 
+  <br/>  o of the potential for fetal harm if teriflunomide is taken during pregnancy 
+  <br/>  o to notify their healthcare provider immediately if a pregnancy occurs or is suspected 
+  <br/>  o to use effective contraception during treatment with teriflunomide and until the teriflunomide plasma concentration is verified to be less than 0.02 mg/L
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.2">5.2,</linkHtml> 
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>), Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.1">8.1</linkHtml>,
+  
+   <linkHtml href="#Section_8.3">8.3</linkHtml>), Clinical Pharmacology (
+  
+   <linkHtml href="#Section_12.3">12.3</linkHtml>)].
+ 
+  </content>
+                     <br/>  • Instruct men taking teriflunomide and not wishing to father a child to use effective contraception to minimize any possible risk to the fetus; their female partners should also use effective contraception. 
+  <br/>  • Advise men wishing to father a child to discontinue use of teriflunomide and undergo an accelerated elimination procedure.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Availability of an Accelerated Elimination Procedure</content>
+                     <br/>  Advise patients that teriflunomide may stay in the blood for up to 2 years after the last dose and that an accelerated elimination procedure may be used if needed
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.3">5.3</linkHtml>)].
+ 
+  </content>
+                     <br/>
+                     <content styleCode="underline">Risk of Infections</content>
+                     <br/>  Inform patients that they may develop a lowering of their white blood cell counts and that their blood counts will be checked before starting teriflunomide.
+
+ </paragraph>
+                  <paragraph>Inform patients that they may be more likely to get infections when taking teriflunomide and that they should contact their physician if they develop symptoms of infection, particularly in case of fever
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.4">5.4</linkHtml>)].
+ 
+  </content>
+                     <br/>  Advise patients that the use of some vaccines should be avoided during treatment with teriflunomide and for at least 6 months after discontinuation.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Hypersensitivity Reactions</content>
+                     <br/>  Advise patients to discontinue teriflunomide and seek immediate medical attention if any signs or symptoms of a hypersensitivity reaction occur
+ 
+  <content styleCode="italics">[see Contraindications (
+  
+   <linkHtml href="#Section_4">4</linkHtml>) and Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.5">5.5</linkHtml>)].
+ 
+  </content>Signs and symptoms can include dyspnea, urticaria, angioedema involving the lips, eyes, throat, or tongue, or skin rash.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Serious Skin Reactions</content>
+                     <br/>  Advise patients to discontinue teriflunomide and seek immediate medical attention if any signs of a serious skin reaction, such as SJS or TEN, occur
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.10">5.6</linkHtml>)].
+ 
+  </content>Signs and symptoms can include rash, mouth sores, blisters, or peeling skin.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">DRESS/Multi-organ Hypersensitivity</content>
+                     <br/>  Instruct patients and caregivers that a fever or rash associated with signs of other organ system involvement (e.g., lymphadenopathy, hepatic dysfunction) may be drug-related and should be reported to their healthcare provider immediately. Teriflunomide should be discontinued immediately if a serious hypersensitivity reaction is suspected
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.11">5.7</linkHtml>)].
+ 
+  </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Cutaneous and Mucocutaneous Ulcers and Impaired Wound Healing</content>
+                     <content styleCode="italics">
+                        <br/>
+                     </content>
+                  </paragraph>
+                  <br/>
+                  <paragraph>Advise patients to seek medical attention if they develop cutaneous or mucocutaneous ulcers or experience impaired wound healing after a surgery
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.13">5.8</linkHtml>)].
+ 
+  </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Peripheral Neuropathy</content>
+                     <br/>  Inform patients that they may develop peripheral neuropathy. Advise patients that they should contact their physician if they develop symptoms of peripheral neuropathy, such as numbness or tingling of hands or feet
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.6">5.9</linkHtml>)].
+ 
+  </content>
+                     <br/>
+                     <content styleCode="underline">Increased Blood Pressure</content>
+                     <br/>  Inform patients that teriflunomide may increase blood pressure
+ 
+  <content styleCode="italics">[see Warnings and Precautions (
+  
+   <linkHtml href="#Section_5.7">5.10</linkHtml>)].
+ 
+  </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Lactation</content>
+                     <br/>  Advise females not to breastfeed during treatment with teriflunomide
+ 
+  <content styleCode="italics">[see Use in Specific Populations (
+  
+   <linkHtml href="#Section_8.2">8.2</linkHtml>)].
+ 
+  </content>
+                  </paragraph>
+                  <br/>
+                  <paragraph>Distributed by: 
+  <br/>  CivicaScript, LLC 
+  <br/>  Lehi, UT 84048 
+  <br/>  Manufactured by: 
+  <br/>  Annora Pharma Pvt. Ltd. 
+  <br/>  Sangareddy - 502313, 
+  <br/>  Telangana, India.
+ </paragraph>
+                  <br/>
+                  <paragraph>Revised: 04/2026</paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Unclassified_Section_13">
+               <id root="5e7f1c5f-438b-edeb-e063-6294a90a03db"/>
+               <code code="42231-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL MEDGUIDE SECTION"/>
+               <title>Medication Guide</title>
+               <text>
+                  <br/>
+                  <paragraph>
+                     <content styleCode="bold"/>
+                  </paragraph>
+                  <br/>
+                  <paragraph>      </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <br/>
+                     </content>
+                  </paragraph>
+                  <table cellspacing="0" cellpadding="0" border="0">
+                     <tbody>
+                        <tr styleCode="Botrule">
+                           <td align="center" styleCode="Lrule Rrule" valign="middle">
+                              <content styleCode="bold">Teriflunomide 
+      <br/>  (ter i FLOO noe mide) 
+      <br/>  Tablets
+     </content> 
+   
+    </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td align="justify" styleCode="Lrule Rrule" valign="middle">
+                              <br/>  Read this Medication Guide before you start using teriflunomide tablets and each time you get a refill. There may be new information. This information does not take the place of talking with your healthcare provider about your medical condition or your treatment. 
+    </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td align="justify" styleCode="Lrule Rrule" valign="middle">
+                              <br/>
+                              <br/>
+                              <content styleCode="bold">What is the most important information I should know about teriflunomide tablets?</content>
+                              <br/>
+                              <content styleCode="bold">Teriflunomide tablets may cause serious side effects, including:</content>
+                              <br/>
+                              <content styleCode="bold">• Liver problems:</content> Teriflunomide tablets may cause serious liver problems, including liver failure that can be life-threatening and may require a liver transplant. Your risk of developing serious liver problems may be higher if you already have liver problems or take other medicines that also affect your liver. Your healthcare provider should do blood tests to check your liver: 
+     <br/>  o within 6 months before you start taking teriflunomide tablets 
+     <br/>  o 1 time a month for 6 months after you start taking teriflunomide tablets 
+     <br/>   Call your healthcare provider right away if you have any of the following symptoms of liver problems: o nausea 
+     <br/>  o vomiting 
+     <br/>  o stomach pain 
+     <br/>  o loss of appetite 
+     <br/>  o tiredness 
+     <br/>  o your skin or the whites of your eyes turn yellow 
+     <br/>  o dark urine 
+     <br/>  •
+    
+     <content styleCode="bold"> Harm to your unborn baby:</content> Teriflunomide tablets may cause harm to your unborn baby. Do 
+     <br/>
+                              <br/>  not take teriflunomide tablets if you are pregnant. Do not take teriflunomide tablets unless you are using effective birth control. 
+     <br/>  o If you are a female, you should have a pregnancy test before you start taking teriflunomide tablets. Use effective birth control during your treatment with teriflunomide tablets. 
+     <br/>  o After stopping teriflunomide tablets, continue using effective birth control until you have blood tests to make sure your blood levels of teriflunomide are low enough. 
+     <br/>  o If you become pregnant while taking teriflunomide tablets or within 2 years after you stop taking it, tell your healthcare provider right away. 
+     <br/>
+                              <content styleCode="bold">o For men taking teriflunomide tablets:</content>
+                              <br/>  • If your female partner plans to become pregnant, you should stop taking teriflunomide tablets and ask your healthcare provider how to quickly lower the levels of teriflunomide in your blood. 
+     <br/>  • If your female partner does not plan to become pregnant, you and your female partner should use effective birth control during your treatment with teriflunomide tablets. Teriflunomide remains in your blood after you stop taking it, so continue using effective birth control until teriflunomide blood levels have been checked and they are low enough.  
+     <br/>
+                              <content styleCode="bold">Teriflunomide may stay in your blood for up to 2 years after you stop taking it. Your healthcare provider can prescribe a medicine to help lower your blood levels of teriflunomide more quickly. Talk to your healthcare provider if you want more information about this.</content>
+                           </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td align="justify" styleCode="Lrule Rrule" valign="middle">
+                              <br/>
+                              <content styleCode="bold">What are teriflunomide tablets?</content>
+                              <br/>  • Teriflunomide tablets are a prescription medicine used to treat relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults. 
+     <br/>  • It is not known if teriflunomide tablets are safe and effective in children. 
+   
+    </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td align="justify" styleCode="Lrule Rrule" valign="middle">
+                              <br/>
+                              <content styleCode="bold">Who should not take teriflunomide tablets?</content>  
+     <br/>
+                              <content styleCode="bold">Do not take teriflunomide tablets if you:</content>
+                              <br/>  • have severe liver problems. 
+     <br/>  • are pregnant or are of childbearing age and not using effective birth control. 
+     <br/>  • have had an allergic reaction to leflunomide, teriflunomide, or any other ingredients in teriflunomide tablets. Please see the end of this Medication Guide for a complete list of ingredients in teriflunomide tablets. 
+     <br/>  • take a medicine called leflunomide.
+   
+    </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td align="justify" styleCode="Lrule Rrule" valign="middle">
+                              <br/>
+                              <content styleCode="bold">Before you take teriflunomide tablets, tell your healthcare provider about all of your medical conditions, including if you:</content>
+                              <br/>  • have liver or kidney problems. 
+     <br/>  • have a fever or infection, or you are unable to fight infections. 
+     <br/>  • have numbness or tingling in your hands or feet that is different from your MS symptoms. 
+     <br/>  • have diabetes. 
+     <br/>  • have had serious skin problems when taking other medicines. 
+     <br/>  • have breathing problems. 
+     <br/>  • have high blood pressure. 
+     <br/>  • have had recent surgery or are planning to have surgery. 
+     <br/>  • you have an unhealed wound 
+     <br/>  • are breastfeeding or plan to breastfeed. It is not known if teriflunomide passes 
+     <br/>
+                              <br/>  into your breast milk. You and your healthcare provider should decide if you will take teriflunomide tablets or breastfeed. You should not do both. 
+     <br/>    
+     <br/>
+                              <content styleCode="bold">Tell your healthcare provider about all the medicines you take,</content> including prescription and over-the-counter medicines, vitamins, and herbal supplements. Using teriflunomide tablets and other medicines may affect each other causing serious side effects. Teriflunomide tablets may affect the way other medicines work, and other medicines may affect how teriflunomide tablets work. 
+     <br/>    
+     <br/>  Especially tell your healthcare provider if you take medicines that could raise your chance of getting infections, including medicines used to treat cancer or to control your immune system. 
+     <br/>    
+     <br/>  Ask your healthcare provider or pharmacist for a list of these medicines if you are not sure. 
+     <br/>  Know the medicines you take. Keep a list of them to show your healthcare provider or pharmacist when you get a new medicine. 
+   
+    </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td align="justify" styleCode="Lrule Rrule" valign="middle">
+                              <br/>
+                              <content styleCode="bold">How should I take teriflunomide tablets?</content>
+                              <br/>  • Take teriflunomide tablets exactly as your healthcare provider tells you to take them. 
+     <br/>  • Take teriflunomide tablets 1 time each day. 
+     <br/>  • Take teriflunomide tablets with or without food. 
+   
+    </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td align="justify" styleCode="Lrule Rrule" valign="middle">
+                              <br/>
+                              <br/>
+                              <content styleCode="bold">What are the possible side effects of teriflunomide tablets?</content>
+                              <br/>
+                              <content styleCode="bold">Teriflunomide tablets may cause serious side effects, including:</content>
+                              <br/>  • see
+    
+     <content styleCode="bold"> “What is the most important information I should know about teriflunomide tablets?”</content>
+                              <br/>  • 
+    
+     <content styleCode="bold">decreases in your white blood cell count.</content> Your white blood cell counts should be checked before you start taking teriflunomide tablets. When you have a low white blood cell count you: 
+     <br/>  o 
+    
+     <content styleCode="bold">may have more frequent infections.</content> You should have a skin test for TB (tuberculosis) before you start taking teriflunomide tablets. Tell your healthcare provider if you have any of these symptoms of an infection: 
+     <br/>  • fever 
+     <br/>  • tiredness 
+     <br/>  • body aches 
+     <br/>  • chills 
+     <br/>  • nausea 
+     <br/>  • vomiting 
+     <br/>  o 
+    
+     <content styleCode="bold">should not receive certain vaccinations during your treatment</content> with teriflunomide tablets and for 6 months after your treatment with teriflunomide tablets ends. 
+     <br/>  • 
+    
+     <content styleCode="bold">allergic reactions</content>. Stop taking teriflunomide tablets and call your healthcare provider right away or get emergency medical help if you have difficulty breathing, itching, swelling on any part of your body including in your lips, eyes, throat, or tongue. 
+     <br/>  • 
+    
+     <content styleCode="bold">serious skin reactions</content>. Teriflunomide tablets may cause serious skin reactions that may lead to death. Stop taking teriflunomide tablets and call your healthcare provider right away or get emergency medical help if you have any of the following symptoms: rash or redness and peeling, mouth sores or blisters. 
+     <br/>  • 
+    
+     <content styleCode="bold">other types of allergic reactions or serious problems that may affect different parts of the body such as your liver, kidneys, heart, or blood cells</content>. You may or may not have a rash with these types of reactions. Other symptoms you may have are: 
+     <br/>  o severe muscle pain 
+     <br/>  o swollen lymph glands 
+     <br/>  o swelling of your face 
+     <br/>  o unusual bruising or bleeding 
+     <br/>  o weakness or tiredness 
+     <br/>  o yellowing of your skin or the white part of your eyes 
+     <br/>  If you have a fever or rash with any of the above symptoms, stop taking teriflunomide tablets and call your healthcare provider right away 
+     <br/>
+                              <content styleCode="bold">• ulcers of the skin or mucous membranes (such as the eyes, nose, lips, mouth, or genitals) and impaired wound healing.</content>Teriflunomide tablets may cause ulcers and impaired wound healing. Tell your healthcare provider right away if any of the following happen: 
+     <br/>  o you develop ulcers during treatment with teriflunomide tablets 
+     <br/>  o you experience impaired wound healing during treatment with teriflunomide tablets 
+     <br/>  o you are going to have surgery 
+     <br/>  o you still have an unhealed wound following surgery 
+     <br/>  • 
+    
+     <content styleCode="bold">numbness or tingling in your hands or feet that is different from your MS symptoms</content>. You have a higher chance of getting these symptoms if you: 
+     <br/>  o are over 60 years of age 
+     <br/>  o take certain medicines that affect your nervous system 
+     <br/>  o have diabetes 
+     <br/>  Tell your healthcare provider if you have numbness or tingling in your hands or feet that is different from your MS. 
+     <br/>  • 
+    
+     <content styleCode="bold">high blood pressure</content>. Your healthcare provider should check your blood pressure before you start taking teriflunomide tablets and while you are taking teriflunomide tablets. 
+     <br/>  •
+    
+     <content styleCode="bold"> new or worsening breathing problems</content>. These may be serious and lead to death. Call your healthcare provider right away or get emergency medical help if you have shortness of breath or coughing with or without fever. 
+     <br/>  The most common side effects of teriflunomide tablets include: 
+     <br/>  • headache 
+     <br/>  • diarrhea 
+     <br/>  • nausea 
+     <br/>  • hair thinning or loss (alopecia) 
+     <br/>  • increases in the results of blood tests to check your liver function  
+     <br/>  These are not all the possible side effects of teriflunomide tablets. For more information, ask your healthcare provider or pharmacist.  
+     <br/>   Call your healthcare provider for medical advice about side effects. You may report side effects to FDA at 1-800-FDA-1088.
+   
+    </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td align="justify" styleCode="Lrule Rrule" valign="middle">
+                              <br/>   
+    
+     <content styleCode="bold">How should I store teriflunomide tablets?</content>
+                              <br/>  • Store teriflunomide tablets at room temperature between 68°F to 77°F (20°C to 25°C). 
+     <br/>  • Keep teriflunomide tablets and all medicines out of the reach of children.
+   
+    </td>
+                        </tr>
+                        <tr styleCode="Botrule">
+                           <td align="justify" styleCode="Lrule Rrule" valign="middle">
+                              <br/>
+                              <content styleCode="bold">General information about the safe and effective use of teriflunomide tablets.</content>
+                              <br/>  Medicines are sometimes prescribed for purposes other than those listed in a Medication Guide. Do not use teriflunomide tablets for a condition for which it was not prescribed. Do not give teriflunomide tablets to other people, even if they have the same symptoms you have. They may harm them. 
+     <br/>  You can ask your healthcare provider or pharmacist for information about teriflunomide tablets that is written for health professionals.  
+     <br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td align="justify" styleCode="Lrule Rrule" valign="middle">
+                              <br/>
+                              <content styleCode="bold">What are the ingredients in teriflunomide tablets?</content>
+                              <br/>
+                              <content styleCode="bold">Active ingredient:</content> teriflunomide 
+     <br/>
+                              <content styleCode="bold">Inactive ingredients in 7 mg and 14 mg tablets:</content> colloidal silicon dioxide, corn starch, hydroxypropyl cellulose, lactose monohydrate, magnesium stearate, microcrystalline cellulose and sodium starch glycolate. The film coating includes hypromellose, polyethylene glycol, talc, titanium dioxide, and yellow iron oxide (for 7 mg). 
+     <br/>  For more information, call Annora Pharma Private Limited at 1-866-495-1995. 
+     <br/>    
+     <br/>
+                              <br/>  Distributed by: 
+     <br/>  CivicaScript, LLC 
+     <br/>  Lehi, UT 84048 
+     <br/>  Manufactured by: 
+     <br/>  Annora Pharma Pvt. Ltd. 
+     <br/>  Sangareddy - 502313, 
+     <br/>  Telangana, India.
+   
+    </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <br/>
+                  <paragraph>This Medication Guide has been approved by the U.S. Food and Drug Administration.</paragraph>
+                  <paragraph>Revised: 04/2026</paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Section_18">
+               <id root="5e7f1c5f-438c-edeb-e063-6294a90a03db"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>PACKAGE LABEL.PRINCIPAL DISPLAY PANEL</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Teriflunomide Tablets 7 mg - Container Label 
+   <br/>
+                     </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <renderMultiMedia referencedObject="MM4"/>
+                     </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold"> </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Teriflunomide Tablets 14 mg - Container Label  </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <renderMultiMedia referencedObject="MM5"/>
+                     </content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20260404"/>
+               <component>
+                  <observationMedia ID="MM4">
+                     <text>teriflunamide7mgcontainerlabel</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="teriflunamide7mgcontainerlabel.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="MM5">
+                     <text>teriflunamide14mgcontainerlabel</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="teriflunamide14mgcontainerlabel.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>
